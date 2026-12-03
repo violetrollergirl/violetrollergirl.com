@@ -306,7 +306,7 @@ Here are cryptocurrency-backed payment cards I'm familiar with.
 
 | Name | Network | <abbr title="Know Your Customer">KYC</abbr>? | Notes |
 | - | - | - | - |
-| [KAST Card (referral link)]({{ site.data.affiliates.kast }}){:target="_blank"} | Visa | Yes | Easiest, but not at all private. When signing up via referral link, Kast reveals your legal first name to your referrer. [Sign up here](https://kast.xyz/ "Sign up to KAST without using a referral link."){:target="_blank"} to avoid this. |
+| [KAST Card (referral link)]({{ site.data.affiliates.kast }}){:target="_blank"} | Visa | Yes | Easiest, but not at all private, and unavailable in some jurisdictions (for example: Georgia USA). When signing up via referral link, Kast reveals your legal first name to your referrer. [Sign up here](https://kast.xyz/ "Sign up to KAST without using a referral link."){:target="_blank"} to avoid this. |
 | [MetaMask Card](https://metamask.io/card){:target="_blank"} | MasterCard | Yes | |
 | [Zebec](https://zebec.io/){:target="_blank"} | Visa | Lite | Can be relatively private/anonymous, but complex and confusing. |
 
