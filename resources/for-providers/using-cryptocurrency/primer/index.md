@@ -40,7 +40,7 @@ Broadly speaking, there are two main reasons anyone uses money, sex worker or no
 
 Both are valid uses, but let's be frank: most of us are poor. We don't have large investment portfolios. We don't care about the crypto stock market. We aren't tracking the volatility metrics of a given coin or how strong the Dollar is against the Euro today or next week. We are mostly just trying to survive, and so we aren't here to learn day trading strategies.
 
-As a sex worker, I just want an easy way to pay for things (like [my ads]({% link index.html %}#links-group-ad-listings)) and a private way for my clients and customers to pay me. Unfortunately, if we rely on traditional payment methods, which is often called the "fiat" economy, we are taking on a bunch of additional risks. These risks include:
+As a sex worker, I just want an easy way to pay for things (like [my ads]({% link links-group/ad-listings/index.md %})) and a private way for my clients and customers to pay me. Unfortunately, if we rely on traditional payment methods, which is often called the "fiat" economy, we are taking on a bunch of additional risks. These risks include:
 
 - having our legal identity revealed ("doxxed") to our client or customer
 - getting banned from the payment app we're using, or losing access to our bank account (getting "de-banked") and having our funds in it frozen or confiscated
