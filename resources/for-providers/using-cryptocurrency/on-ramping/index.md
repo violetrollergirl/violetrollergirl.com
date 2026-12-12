@@ -58,6 +58,8 @@ You can think of Zodl's "request via QR code" feature like a simplistic point-of
 
 ### Getting paid in Zcash when your client or customer only has Bitcoin
 
+<iframe src="https://zecsy.com/guides/for-sellers/swap-deposit/" width="100%" height="720"></iframe>
+
 Zodl also has a neat feature worth knowing about that makes it possible for you to receive cryptocurrency deposits (or even payments!) regardless of whether your client or customer will send you shielded Zcash directly. It's called a "swap deposit," and it's one way I make paying me in cryptocurrency easy for clients who won't deal with anything except Bitcoin, Ethereum, or whatever their cryptocurrency of choice is.
 
 As swap deposits require entering a "refund" address for cases where the currency swap fails, there are two ways to perform one with Zodl.
