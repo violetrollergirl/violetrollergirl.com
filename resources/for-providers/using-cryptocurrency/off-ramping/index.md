@@ -60,6 +60,8 @@ One way to think about this is: [Zcash](https://z.cash/){:target="_blank"} in [Z
 
 ### Paying in Bitcoin when you only have Zcash
 
+<iframe src="https://zecsy.com/guides/for-sellers/paying-for-your-ad/" width="100%" height="720"></iframe>
+
 Although Zcash is a superior private currency, most of the crypto world still relies on other surveillable systems, like Bitcoin.
 
 In March of 2026, Square Inc., a popular point-of-sale system vendor, enabled their [Bitcoin support](https://squareup.com/us/en/bitcoin){:target="_blank"} for hundreds of thousands of small businesses by default. All of these businesses, including many brick-and-mortar stores, simultaneously [began accepting Bitcoin payments through their Square POS](https://www.coindesk.com/business/2026/03/30/jack-dorsey-s-square-auto-enables-bitcoin-payments-for-millions-of-u-s-businesses){:target="_blank"}.
