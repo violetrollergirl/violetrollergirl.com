@@ -9,7 +9,7 @@ featured_image:
   url: images/gallery-originals/lounging-poolside-in-bikini.jpg
 prev: resources/for-providers/using-cryptocurrency/on-ramping/
 next: resources/for-providers/using-cryptocurrency/convincing-clients/
-last_modified: Wed Sep 23 20:10:53 EDT 2026
+last_modified: Sun Dec 13 19:58:45 EST 2026
 ---
 
 # Off-ramping: where and how to spend your cryptocurrency
@@ -68,9 +68,9 @@ In March of 2026, Square Inc., a popular point-of-sale system vendor, enabled th
 
 Thankfully, cryptocurrencies can be easily converted from one to another so it's easy to pay in a vendor's cryptocurrency of choice even if you only keep a balance in Zcash. There are lots of ways to do this, but many are clunky and require you to be quite careful about exchange rates, conversion fees, and payment processing times.
 
-By far the easiest method is [Zodl's "Crosspay" feature](https://support.zodl.com/article/24-using-crosspay-to-spend-zec){:target="_blank"}, so named because it makes "cross-chain, cross-currency payments" simple and safe. Let's work through a common use case I have one step at a time and show Crosspay at work.
+By far the easiest method is [Zodl's "CrossPay" feature](https://support.zodl.com/article/24-using-crosspay-to-spend-zec){:target="_blank"}, so named because it makes "cross-chain, cross-currency payments" simple and safe. Let's work through a common use case I have one step at a time and show CrossPay at work.
 
-One very common need I have is to pay for my escort ads. Many escort directories and mall sites will accept payment in Bitcoin, but I'm aware of none who accept Zcash. (Obviously, if you know of one, please [contact](#contact) me to tell me about it!) This is where Crosspay shines.
+One very common need I have is to pay for my escort ads. Many escort directories and mall sites will accept payment in Bitcoin, but I'm aware of none who accept Zcash. (Obviously, if you know of one, please [contact](#contact) me to tell me about it!) This is where CrossPay shines.
 
 Suppose you have some ZEC and you want to [load up your Tryst TLC balance](https://help.tryst.link/en-gb/22-payments-accounts/86-managing-your-membership){:target="_blank"}. Here's what you can do.
 
@@ -97,7 +97,7 @@ Suppose you have some ZEC and you want to [load up your Tryst TLC balance](https
 
 1. Click on the address itself (*not* the "payment link") to copy the Bitcoin address to your clipboard. Keep a note of this address somewhere, like a text window or just in your clipboard. We'll need it later. I like to use [Signal's "Note to self" feature](https://support.signal.org/hc/en-us/articles/360043272451-Note-to-Self){:target="_blank"}, which is also a secure way to send it to my other devices if I'm not already doing this all from one device.
 1. Now, open Zodl.
-1. Click on Zodl's "Pay" button to open the Crosspay screen.
+1. Click on Zodl's "Pay" button to open the CrossPay screen.
 
     ![Screenshot of the Zodl home screen.]({% link resources/for-providers/using-cryptocurrency/off-ramping/screenshot.com-zodl-support.home.png %}){:loading="lazy"}
 
@@ -109,13 +109,13 @@ Suppose you have some ZEC and you want to [load up your Tryst TLC balance](https
     1. In the `Address` field, paste the Bitcoin payment address you copied from Tryst earlier.
 1. Now choose how much to pay by entering an amount in either Bitcoin units or, if you have [enabled Zodl's currency conversion](https://support.zodl.com/article/27-enabling-currency-conversion){:target="_blank"} feature in its settings, in fiat units.
 
-    ![Screenshot of the Zodl Crosspay screen filled with a payee and an amount.]({% link resources/for-providers/using-cryptocurrency/off-ramping/screenshot.com-zodl-support.payee-and-amount.png %}){:loading="lazy"}
+    ![Screenshot of the Zodl CrossPay screen filled with a payee and an amount.]({% link resources/for-providers/using-cryptocurrency/off-ramping/screenshot.com-zodl-support.payee-and-amount.png %}){:loading="lazy"}
 
-1. Click "Review" at the bottom of the Zodl Crosspay screen. Zodl's "Pay Now" drawer will open.
+1. Click "Review" at the bottom of the Zodl CrossPay screen. Zodl's "Pay Now" drawer will open.
 1. Review your payment and ensure that the fiat amount, if shown, will cover your Tryst TLC order.
 1. Click "Confirm" when you are ready to make your payment and send the transaction.
 
-    ![Screenshot of the Zodl Crosspay review payment drawer.]({% link resources/for-providers/using-cryptocurrency/off-ramping/screenshot.com-zodl-support.review-crosspay-payment.jpg %}){:loading="lazy"}
+    ![Screenshot of the Zodl CrossPay review payment drawer.]({% link resources/for-providers/using-cryptocurrency/off-ramping/screenshot.com-zodl-support.review-crosspay-payment.jpg %}){:loading="lazy"}
 
 In my experience, it takes about 5 to 10 minutes for the transaction to complete, so make sure you also have at least that much time on the Tryst payment timer before you confirm your transaction, or you may not be able to get your account credited before your purchase order expires. If that does happen, you'll have to speak with a support representative about crediting your account.
 
@@ -222,7 +222,7 @@ You can also [buy airline tickets on Travala](https://www.travala.com/?tab=fligh
 
 ### Buying email services with cryptocurrency
 
-- [ProtonMail](https://protonmail.com/){:target="_blank"} - This popular managed email service provider [accepts payments for their premium services via Bitcoin](https://proton.me/support/pay-with-bitcoin){:target="_blank"}, so you can pay anonymously by [using Crosspay via your Zodl wallet app](#paying-in-bitcoin-when-you-only-have-zcash) just as you do for Tryst or other vendors.
+- [ProtonMail](https://protonmail.com/){:target="_blank"} - This popular managed email service provider [accepts payments for their premium services via Bitcoin](https://proton.me/support/pay-with-bitcoin){:target="_blank"}, so you can pay anonymously by [using CrossPay via your Zodl wallet app](#paying-in-bitcoin-when-you-only-have-zcash) just as you do for Tryst or other vendors.
 
 ### Buying phone services with cryptocurrency
 
@@ -278,7 +278,7 @@ While some providers do these checks ourselves, there are also specialized servi
     - **Please use me as a reference** by entering my email address (`{{ site.contact.email }}`) because I get referral credits and it will save me money:
     ![Screenshot of the Laura Cohen Precautionary Investigations new prospect sign up form showing how to enter {{ site.title }} as a referral source.]({% link resources/for-providers/using-cryptocurrency/off-ramping/screenshot.laura-cohen-precautionary-investigations.referral.png %}){:loading="lazy"}
 
-Always remember that Bitcoin payments are *never* anonymous so, for your protection, I recommend [paying using Zodl's Crosspay feature](#paying-in-bitcoin-when-you-only-have-zcash), same as you would pay for your Tryst ad.
+Always remember that Bitcoin payments are *never* anonymous so, for your protection, I recommend [paying using Zodl's CrossPay feature](#paying-in-bitcoin-when-you-only-have-zcash), same as you would pay for your Tryst ad.
 
 ### [ZECMap](https://zecmap.com/){:target="_blank"}: a global Zcash business directory
 
