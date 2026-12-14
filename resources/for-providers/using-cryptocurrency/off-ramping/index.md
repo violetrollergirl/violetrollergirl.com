@@ -9,7 +9,7 @@ featured_image:
   url: images/gallery-originals/lounging-poolside-in-bikini.jpg
 prev: resources/for-providers/using-cryptocurrency/on-ramping/
 next: resources/for-providers/using-cryptocurrency/convincing-clients/
-last_modified: Sun Dec 13 19:58:45 EST 2026
+last_modified: Mon Dec 14 17:34:04 EST 2026
 ---
 
 # Off-ramping: where and how to spend your cryptocurrency
@@ -24,6 +24,7 @@ In the traditional financial system, spending money comes with a privacy trade-o
 
 ## In this article
 
+1. [A ZECsy overview](#a-zecsy-overview)
 1. [Paying directly in cryptocurrency](#paying-directly-in-cryptocurrency)
     1. [Paying in Bitcoin when you only have Zcash](#paying-in-bitcoin-when-you-only-have-zcash)
 1. [Piggyback on the gift card economy](#piggyback-on-the-gift-card-economy)
@@ -45,6 +46,10 @@ In the traditional financial system, spending money comes with a privacy trade-o
 1. [Join a digital employment cooperative that accepts cryptocurrency](#join-a-digital-employment-cooperative-that-accepts-cryptocurrency)
     1. [Opolis: a crypto-native independent employment platform](#opolis-a-crypto-native-independent-employment-platform)
 1. [Convert crypto back to fiat currency](#convert-crypto-back-to-fiat-currency)
+
+## A ZECsy overview
+
+<iframe src="https://zecsy.com/guides/for-buyers/spending-crypto/" width="100%" height="720"></iframe>
 
 ## Paying directly in cryptocurrency
 
