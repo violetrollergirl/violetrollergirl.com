@@ -154,6 +154,9 @@ paginate_path: /blog/page/:num/
 feed:
   path: /blog/feed.xml
 
+sass:
+  style: compressed
+
 plugins:
   - jekyll-redirect-from
   - jekyll-paginate

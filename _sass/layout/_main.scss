@@ -133,9 +133,9 @@
 
     .thumb {
       @include vendor('transition-delay', '#{$defaultDelay}');
-      height: calc(#{calc(100vh / ($rows + $pad))} - #{calc(_size(header) / $rows)});
+      height: #{calc(100vh / (#{$rows} + #{$pad}))} - #{calc(_size(header) / #{$rows})};
       min-height: $minHeight;
-      width: (calc(100% / $columns));
+      width: (calc(100% / #{$columns}));
 
       @for $i from 1 through (($rows * $columns) * 1.5) {
         &:nth-child(#{$i}) {

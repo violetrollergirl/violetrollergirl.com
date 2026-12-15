@@ -2,7 +2,6 @@
  * Alternate stylesheet ("skin") for the
  * "Cyberpunk Hentai Succubus" color scheme.
  */
-@use "sass:map";
 
 // Palette.
 $palette: (
@@ -26,5 +25,5 @@ $palette: (
 
 /* Type */
 body, input, select, textarea {
-    color: map.get($palette, "fg");
+    color: map-get($palette, "fg");
 }
