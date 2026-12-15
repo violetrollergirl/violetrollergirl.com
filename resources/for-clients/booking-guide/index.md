@@ -221,6 +221,7 @@ The second field of my booking form is a drop-down menu for choosing the method 
 * You are expected to choose one from the following options:
     * Choose `my legal ID document` if you will send a selfie of yourself holding a driver's license or other government-issued photo ID document.
     * Choose `employment information` if you will send a link to your LinkedIn profile and are willing to verify your employment information via discreet email confirmation loop.
+    * Choose `companion references` if you prefer to send references from providers you've recently seen.
     * Choose `a video vibe check` if you prefer to use a real-time secure video call as an alternative to my traditional screening methods.
     * Choose `a deposit for a social date at a public venue` if you will send a deposit to confirm a reservation with me in person at a public venue for a platonic date, sometimes also called a "meet and greet."
 

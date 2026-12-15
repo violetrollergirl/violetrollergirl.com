@@ -11,7 +11,6 @@
      <link rel="alternate stylesheet" title="ZECsy" href="color-overlay-zecsy.css">
    (or a plain rel="stylesheet" to make it the permanent scheme)
    ========================================================================== */
-
 /* ---------- Palette tokens ---------- */
 :root {
   --bg: #fff4fa;
@@ -34,6 +33,9 @@
   --violet-rgb: 122, 43, 214;
   --on-accent: #ffffff;
   --on-gold: #2a1030;            /* dark text/icons on gold fills */
+  --invalid: #c8102e;            /* validation error: ruby, distinct from the pink accent */
+  --invalid-rgb: 200, 16, 46;
+  --invalid-tint: 0.10;
   --shadow: rgba(122, 43, 214, 0.18);
   --icon-filter: invert(1);      /* original icons are light-on-dark */
   color-scheme: light;
@@ -60,6 +62,9 @@
     --accent-active: #d63a85;
     --violet-rgb: 185, 140, 255;
     --on-accent: #ffffff;
+    --invalid: #ff6b6b;
+    --invalid-rgb: 255, 107, 107;
+    --invalid-tint: 0.18;
     --shadow: rgba(0, 0, 0, 0.5);
     --icon-filter: none;
     color-scheme: dark;
@@ -86,6 +91,9 @@
   --accent-active: #d63a85;
   --violet-rgb: 185, 140, 255;
   --on-accent: #ffffff;
+  --invalid: #ff6b6b;
+  --invalid-rgb: 255, 107, 107;
+  --invalid-tint: 0.18;
   --shadow: rgba(0, 0, 0, 0.5);
   --icon-filter: none;
   color-scheme: dark;
@@ -281,4 +289,48 @@ body.ie #gallery:after { background: rgba(var(--bg-rgb), 0.55); }
 a:focus-visible, button:focus-visible, .button:focus-visible {
   outline: 2px solid var(--gold);
   outline-offset: 3px;
+}
+
+/* ---------- Validation: invalid values ---------- */
+/* Shown immediately, including on page load, before any interaction. */
+
+/* Replaces the original's pure-red :invalid styling with the themed ruby tone. */
+input:invalid, select:invalid, textarea:invalid {
+  background: rgba(var(--invalid-rgb), var(--invalid-tint));
+  border: 1px dotted var(--invalid);
+}
+
+/* Required fields that fail validation get a stronger, solid treatment.
+   aria-invalid="true" (set by your own scripts) matches the same look. */
+input:required:invalid,
+select:required:invalid,
+textarea:required:invalid,
+input[aria-invalid="true"],
+select[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+  border: 1px solid var(--invalid);
+  box-shadow: inset 0 0 0 1px var(--invalid);
+}
+
+input:required:invalid:focus,
+select:required:invalid:focus,
+textarea:required:invalid:focus,
+input[aria-invalid="true"]:focus,
+select[aria-invalid="true"]:focus,
+textarea[aria-invalid="true"]:focus {
+  box-shadow: inset 0 0 0 2px var(--invalid), 0 0 0 3px rgba(var(--invalid-rgb), 0.25);
+}
+
+/* Label of an invalid required field */
+.field:has(:required:invalid) > label,
+.field:has([aria-invalid="true"]) > label { color: var(--invalid); }
+
+/* Required checkboxes / radios (the real input is hidden; the label box is drawn) */
+input[type="checkbox"]:required:invalid + label,
+input[type="radio"]:required:invalid + label { color: var(--invalid); }
+
+input[type="checkbox"]:required:invalid + label:before,
+input[type="radio"]:required:invalid + label:before {
+  background: rgba(var(--invalid-rgb), var(--invalid-tint));
+  box-shadow: 0 0 0 2px var(--invalid);
 }

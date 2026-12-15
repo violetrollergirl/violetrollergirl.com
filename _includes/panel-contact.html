@@ -102,6 +102,7 @@ The "contact" page, as a panel.
                                 <option value="" disabled="disabled" selected="selected" hidden="hidden">Choose safety check method.</option>
                                 <option value="my legal ID document">my legal ID document (free)</option>
                                 <option value="employment information">employment information (free)</option>
+                                <option value="companion references">companion references (payment rquired)</option>
                                 <option value="a video vibe check">a video vibe check (payment required)</option>
                                 <option value="a deposit for a social date at a public venue">a deposit for a social date at a public venue (payment required)</option>
                             </select>
@@ -199,6 +200,7 @@ The "contact" page, as a panel.
                             <option>word of mouth</option>
                         </datalist>
                     </p>
+
                     <p>
                         <label for="booking-inquiry-prospect-attraction" class="form-label">More about me:</label>
                         <sup>
@@ -275,14 +277,12 @@ The "contact" page, as a panel.
                                 <option value="a FMTY">a FMTY (travel with or to you)</option>
                                 <option value="a social-only date">a social date (platonic/screening alternative)</option>
                                 <option value="a virtual video date">a virtual video date (online)</option>
-                                <option value="a texting/sexting session">a texting/sexting session (online)</option>
-                                <option value="a video vibe check">a video vibe check (screening alternative)</option>
-                                <option value="a curiosity call">a curiosity call (phone)</option>
+                                <option value="a curiosity call">a curiosity call/vibe check (screening alternative)</option>
                             </select>
                         </span><!-- .select-wrapper -->
                         <span id="booking-type-outcall-notes" style="display: none;">
                             <br />
-                            (<span class="fa-solid fa-hotel"></span> As a reminder, <a href="{% link availability/outcall/index.md %}">I don't visit private residences when meeting new friends for the first time</a>. If that was your hope, consider a <a href="{% link rate/add-on/social-only/index.md %}">social-only date</a> so we can enjoy a meet-cute first!)
+                            (<span class="fa-solid fa-hotel"></span> As a reminder, <a href="{% link availability/outcall/index.md %}">I <em>may</em> decline to visit private residences when meeting new friends for the first time</a>. If that was your hope, consider a <a href="{% link rate/add-on/social-only/index.md %}">social-only date</a> or a <a href="{% link rate/online/curiosity-call/index.md %}">curiosity call</a> so we can enjoy a meet-cute first!)
                         </span>
 
                         <label for="booking-inquiry-prospect-service-type" class="form-label">for your</label>
