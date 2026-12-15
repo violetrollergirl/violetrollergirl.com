@@ -188,7 +188,7 @@ featured_image:
                             <li id="tech-spec-text-editor"><span class="fa-li fa-solid fa-file-code"></span> <strong>Text editor:</strong> Vim, <a href="{% link _faq/booking/redeeming-easter-eggs.md %}" title="Can you find the secrets in my source code?">obviously</a>! ;)</li>
                             <li id="tech-spec-seafood"><span class="fa-li fa-solid fa-fish"></span> <strong>Seafood:</strong> Salmon, in almost any or all preparations!</li>
                             <li id="tech-spec-season"><span class="fa-li fa-solid fa-cloud-sun"></span> <strong>Season:</strong> Spring or Fall, but I'll always appreciate an adventure in Summer or Winter, too!</li>
-                            <li id="tech-spec-snack"><span class="fa-li fa-solid fa-cookie-bite"></span> <strong>Snack/treat:</strong> Anything that goes into a nice charcuterie board, including nuts (macadamias, omg!), cheeses, dried fruits, and sliced, cured meats.</li>
+                            <li id="tech-spec-snack"><span class="fa-li fa-solid fa-cookie-bite"></span> <strong>Snack/treat:</strong> Anything that goes into a nice charcuterie board, including nuts (macadamias, omg!), olives, cheeses, dried fruits, and sliced, cured meats.</li>
                             <li id="tech-spec-wine"><span class="fa-li fa-solid fa-wine-glass"></span> <strong>Wine:</strong> Dry white, especially a quality Viognier</li>
                             {% comment %}
                             <li id="tech-spec-"><span class="fa-li fa-solid fa-"></span> <strong></strong> </li>
