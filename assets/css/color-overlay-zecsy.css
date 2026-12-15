@@ -1,0 +1,284 @@
+/* ==========================================================================
+   Alternate color scheme: "ZECsy" Pink / Violet / Gold
+   --------------------------------------------------------------------------
+   Theme behaviour:
+     - Light by default
+     - Dark when the OS prefers dark (unless data-theme="light" is set)
+     - Dark when <html data-theme="dark"> is set
+
+   Example:
+     <link rel="stylesheet" href="main.css">
+     <link rel="alternate stylesheet" title="ZECsy" href="color-overlay-zecsy.css">
+   (or a plain rel="stylesheet" to make it the permanent scheme)
+   ========================================================================== */
+
+/* ---------- Palette tokens ---------- */
+:root {
+  --bg: #fff4fa;
+  --bg-rgb: 255, 244, 250;
+  --bg-deep: #ffe6f3;            /* header bar, slightly deeper than bg */
+  --bg-card: #ffffff;
+  --bg-card-rgb: 255, 255, 255;
+  --bg-card-hover: #ffeaf5;
+  --border: #f1cfe3;
+  --text: #2a1030;
+  --text-dim: #6d4f78;
+  --pink: #e6197f;
+  --violet: #7a2bd6;
+  --gold: #f5a800;
+  --gold-rgb: 245, 168, 0;
+  --accent: #e6197f;
+  --accent-rgb: 230, 25, 127;
+  --accent-hover: #c4126a;
+  --accent-active: #b00f62;
+  --violet-rgb: 122, 43, 214;
+  --on-accent: #ffffff;
+  --on-gold: #2a1030;            /* dark text/icons on gold fills */
+  --shadow: rgba(122, 43, 214, 0.18);
+  --icon-filter: invert(1);      /* original icons are light-on-dark */
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1a0a24;
+    --bg-rgb: 26, 10, 36;
+    --bg-deep: #12061a;
+    --bg-card: #2a1238;
+    --bg-card-rgb: 42, 18, 56;
+    --bg-card-hover: #361a48;
+    --border: #4a2560;
+    --text: #fff0fa;
+    --text-dim: #cfaadd;
+    --pink: #ff4fa3;
+    --violet: #b98cff;
+    --gold: #ffc83d;
+    --gold-rgb: 255, 200, 61;
+    --accent: #ff4fa3;
+    --accent-rgb: 255, 79, 163;
+    --accent-hover: #ff7ab8;
+    --accent-active: #d63a85;
+    --violet-rgb: 185, 140, 255;
+    --on-accent: #ffffff;
+    --shadow: rgba(0, 0, 0, 0.5);
+    --icon-filter: none;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #1a0a24;
+  --bg-rgb: 26, 10, 36;
+  --bg-deep: #12061a;
+  --bg-card: #2a1238;
+  --bg-card-rgb: 42, 18, 56;
+  --bg-card-hover: #361a48;
+  --border: #4a2560;
+  --text: #fff0fa;
+  --text-dim: #cfaadd;
+  --pink: #ff4fa3;
+  --violet: #b98cff;
+  --gold: #ffc83d;
+  --gold-rgb: 255, 200, 61;
+  --accent: #ff4fa3;
+  --accent-rgb: 255, 79, 163;
+  --accent-hover: #ff7ab8;
+  --accent-active: #d63a85;
+  --violet-rgb: 185, 140, 255;
+  --on-accent: #ffffff;
+  --shadow: rgba(0, 0, 0, 0.5);
+  --icon-filter: none;
+  color-scheme: dark;
+}
+
+/* ---------- Base ---------- */
+body {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(var(--accent-rgb), 0.16), transparent 38%),
+    radial-gradient(circle at 90% 85%, rgba(var(--violet-rgb), 0.18), transparent 40%);
+  background-attachment: fixed;
+}
+
+body, input, select, textarea { color: var(--text); }
+
+a { color: var(--accent); }
+a:hover {
+  color: var(--accent) !important;
+  border-bottom-color: var(--gold);   /* gold underline on hover */
+}
+
+strong, b,
+h1, h2, h3, h4, h5, h6,
+label,
+table th { color: var(--text); }
+
+h1 a, h2 a, h3 a, h4 a, h5 a, h6 a { color: inherit; }
+
+code {
+  background: var(--bg-card);
+  border-color: var(--border);
+}
+
+hr { border-bottom-color: var(--border); }
+
+*:not(.panel, #wrapper, #gallery):target {
+  box-shadow: 0 0 50px var(--gold);
+}
+
+section img:hover { box-shadow: rgba(var(--gold-rgb), 0.35) -5px 5px 25px; }
+
+/* ---------- Buttons ---------- */
+input[type="submit"], input[type="reset"], input[type="button"], button, .button {
+  box-shadow: inset 0 0 0 2px var(--border);
+  color: var(--text) !important;
+}
+
+input[type="submit"]:hover, input[type="reset"]:hover, input[type="button"]:hover,
+button:hover, .button:hover {
+  box-shadow: inset 0 0 0 2px var(--gold), 0 4px 14px rgba(var(--gold-rgb), 0.45);
+  color: var(--accent) !important;
+}
+
+input[type="submit"]:hover:active, input[type="reset"]:hover:active,
+input[type="button"]:hover:active, button:hover:active, .button:hover:active {
+  background-color: rgba(var(--accent-rgb), 0.15);
+  color: var(--accent) !important;
+}
+
+input[type="submit"].special, input[type="reset"].special, input[type="button"].special,
+button.special, .button.special {
+  background-color: var(--accent);
+  color: var(--on-accent) !important;
+}
+
+input[type="submit"].special:hover, input[type="reset"].special:hover,
+input[type="button"].special:hover, button.special:hover, .button.special:hover {
+  background-color: var(--accent-hover);
+  color: var(--on-accent) !important;
+}
+
+input[type="submit"].special:hover:active, input[type="reset"].special:hover:active,
+input[type="button"].special:hover:active, button.special:hover:active,
+.button.special:hover:active {
+  background-color: var(--accent-active);
+}
+
+#page-home .button { background: var(--bg-card); }
+
+/* ---------- Forms ---------- */
+input[type="text"], input[type="password"], input[type="email"], input[type="tel"],
+input[type="search"], input[type="url"], input[type="number"], input[type="datetime"],
+input[type="datetime-local"], input[list], select, textarea {
+  background: var(--bg-card);
+  color: var(--text);
+}
+
+input[type="text"]:focus, input[type="password"]:focus, input[type="email"]:focus,
+input[type="tel"]:focus, input[type="search"]:focus, input[type="url"]:focus,
+input[type="number"]:focus, input[type="datetime"]:focus,
+input[type="datetime-local"]:focus, input[list]:focus, select:focus, textarea:focus {
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+
+.select-wrapper:before { color: var(--border); }
+
+input[type="checkbox"] + label,
+input[type="radio"] + label { color: var(--text); }
+
+input[type="checkbox"] + label:before,
+input[type="radio"] + label:before { background: var(--bg-card); }
+
+input[type="checkbox"]:checked + label:before,
+input[type="radio"]:checked + label:before {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+
+input[type="checkbox"]:focus + label:before,
+input[type="radio"]:focus + label:before { box-shadow: 0 0 0 2px var(--accent); }
+
+::-webkit-input-placeholder { color: var(--text-dim) !important; }
+:-moz-placeholder           { color: var(--text-dim) !important; }
+::-moz-placeholder          { color: var(--text-dim) !important; }
+:-ms-input-placeholder      { color: var(--text-dim) !important; }
+.formerize-placeholder      { color: var(--text-dim) !important; }
+
+/* ---------- Lists & tables ---------- */
+ul.alt li { border-top-color: var(--border); }
+
+table tbody tr { border-color: var(--border); }
+table tbody tr:nth-child(2n+1) { background-color: var(--bg-card); }
+table thead { border-bottom-color: var(--border); }
+table tfoot { border-top-color: var(--border); }
+table.alt tbody tr td { border-color: var(--border); }
+
+/* ---------- Panels ---------- */
+.panel, .panel-page { background: rgba(var(--bg-rgb), 0.975); }
+
+.panel > .closer, .panel-page > .closer { filter: var(--icon-filter); }
+
+/* ---------- Popup / lightbox (always dark over imagery) ---------- */
+.poptrox-popup { background: rgba(18, 6, 26, 0.925); }
+
+.poptrox-popup .caption h2, .poptrox-popup .caption h3, .poptrox-popup .caption h4,
+.poptrox-popup .caption h5, .poptrox-popup .caption h6 { color: #fff; }
+
+/* ---------- Wrapper overlays & spinner ---------- */
+#wrapper:after { background: rgba(var(--bg-rgb), 0.5); }
+body.ie #wrapper:after { background: rgba(var(--bg-rgb), 0.8); }
+#wrapper:before { filter: var(--icon-filter); }
+
+/* ---------- Header ---------- */
+#header { background: var(--bg-deep); }
+#header h1 { color: var(--text); }
+#header h1 a { color: inherit; }
+#header h1 a:hover { color: inherit !important; }
+#header nav > ul > li a { color: var(--text); }
+#header nav > ul > li a.icon:before { color: var(--text-dim); }
+#header nav > ul > li a:hover { color: var(--accent) !important; }
+#header nav > ul > li a.active { background-color: var(--bg); }
+
+/* ---------- Gallery (text sits on photos, so stays white) ---------- */
+#gallery .thumb:after {
+  background-image: linear-gradient(to top, rgba(26, 10, 36, 0.35) 5%, rgba(26, 10, 36, 0) 35%);
+}
+#gallery .thumb > h2 { color: #fff; }
+#gallery:after { background: rgba(var(--bg-rgb), 0.25); }
+body.ie #gallery:after { background: rgba(var(--bg-rgb), 0.55); }
+
+/* ---------- Main content ---------- */
+#main-content-wrapper { background: rgba(var(--bg-rgb), 0.9); }
+#main-content-wrapper > div:first-child { background-color: rgba(var(--bg-card-rgb), 0.85); }
+
+#post-content header { border-bottom-color: var(--border); }
+#post-content footer { border-top-color: var(--border); }
+
+/* ---------- Footer ---------- */
+#footer .copyright { color: var(--text-dim); }
+
+/* ---------- Nav panel ---------- */
+#navpanel nav a:hover {
+  background: var(--gold);
+  color: var(--on-gold) !important;
+}
+
+/* ---------- Gold accents ---------- */
+/* Gold magnifier on gallery thumbnail hover (sits over the photo) */
+#gallery article.thumb a:hover::after { color: var(--gold); }
+
+/* Thicker gold underline for footer / copyright links on hover */
+#footer .copyright a:hover,
+#main-content-wrapper footer a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+/* Gold focus ring for keyboard users */
+a:focus-visible, button:focus-visible, .button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}

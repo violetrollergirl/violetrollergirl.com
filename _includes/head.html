@@ -45,8 +45,13 @@
 <link rel="stylesheet" href="https://cdn.datatables.net/fixedheader/5.0.0/css/fixedHeader.dataTables.min.css" />
 {% endif %}
 <link rel="stylesheet" href="{{ "assets/css/main.css" | relative_url }}"/>
-<link rel="stylesheet" href="{% link assets/css/cyberpunk.min.css %}" title="Cyberpunk Hentai Succubus" />
+<link rel="alternate stylesheet" href="{% link assets/css/cyberpunk.min.css %}" title="Cyberpunk Hentai Succubus" />
 <link rel="alternate stylesheet" href="{% link assets/css/sweet.min.css %}" title="Sweet Trans Kitten" />
+<!-- TODO: Should be an alternate but we'll test it as default for now. -->
+<link rel="stylesheet" href="{% link assets/css/color-overlay-zecsy.css %}" title="ZECsy" />
+{% comment %}
+<script>{% include style-switcher.js %}</script>
+{% endcomment %}
 <style>
 {% include style.css %}
 </style>
