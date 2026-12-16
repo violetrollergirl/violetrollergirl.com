@@ -20,6 +20,8 @@ author: &author
 description: >-
   A courtesan for the information age, Violet is your brilliant, bubbly, and
   beautiful girlfriend experience whose sophistication meets genuine sparkle.
+featured_image:
+  url: /images/rollergirl-cyberpunk-banner.jpg
 
 include:
   - .well-known
