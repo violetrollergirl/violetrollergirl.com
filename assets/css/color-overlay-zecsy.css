@@ -41,6 +41,13 @@
   color-scheme: light;
 }
 
+@media (prefers-color-scheme: light) {
+  /* For light-on-light icons in light mode. */
+  ul.icons li.light .icon img {
+    filter: invert(1) hue-rotate(180deg);
+  }
+}
+
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #1a0a24;
@@ -68,6 +75,15 @@
     --shadow: rgba(0, 0, 0, 0.5);
     --icon-filter: none;
     color-scheme: dark;
+  }
+
+  /* Exceptions for dark icons. */
+  #contact-link-zcash img,
+  #contact-link-simplex img {
+    filter: brightness(0) invert(1);
+  }
+  ul.icons li.dark .icon img {
+    filter: invert();
   }
 }
 
@@ -97,6 +113,15 @@
   --shadow: rgba(0, 0, 0, 0.5);
   --icon-filter: none;
   color-scheme: dark;
+
+  /* Exceptions for dark icons. */
+  #contact-link-zcash img,
+  #contact-link-simplex img {
+    filter: brightness(0) invert(1);
+  }
+  ul.icons li.dark .icon img {
+    filter: invert();
+  }
 }
 
 /* ---------- Base ---------- */

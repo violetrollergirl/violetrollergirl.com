@@ -67,16 +67,15 @@
   - title: ManyVids
     label: ManyVids
     svg: images/logo.manyvids-heart.svg
-    style: >
-      filter: invert();
+    class:
+      - dark
     url: https://violetrollergirl.manyvids.com/
     description:
       Buy my solo, <abbr title="boy/girl">b/g</abbr>, <abbr title="girl/girl">g/g</abbr>, threesome, fetish, and bondage videos.
   - title: MintStars
     label:
     svg: images/logo.mintstars.chrome.black.png
-    style: >
-      filter: invert();
+    class: dark
     url: https://mintstars.com/violetrollergirl
   - title: QueerCrush
     label:
@@ -103,46 +102,49 @@
   - title: Tryst
     label:
     svg: images/logo.tryst.svg
+    class: light
     url: https://tryst.link/escort/violetrollergirl
     anchor_attributes:
       rel: me
   - title: TS4Rent
     label:
     svg: images/logo.ts4rent.pink-white.svg
+    class: light
     url: https://ts4.rent/violetrollergirl
     anchor_attributes:
       rel: me
   - title: Ivy Societe
     label: Ivy Societe
     svg: images/logo.ivysociete.svg
-    style: >
-      filter: invert();
+    class: dark
     url: https://ivysociete.com/escorts/profile/violet-rollergirl
     anchor_attributes:
       rel: me
   - title: The Erotic Review
     label: "TER ID: 401195"
     svg: images/logo.the-erotic-review.svg
-    style: >
-      filter: invert();
+    class: dark
     url: https://www.theeroticreview.com/reviews/show.asp?id=401195
     anchor_attributes:
       rel: me
   - title: Slixa
     label:
     svg: images/logo.slixa.white.svg
+    class: light
     url: https://www.slixa.com/new-york/new-york/violet-rollergirl
     anchor_attributes:
       rel: me
   - title: Velvet22
     label:
     svg: images/logo.velvet22.light-on-dark.transparent.726x197.png
+    class: light
     url: https://velvet22.com/trans/violet-rollergirl
     anchor_attributes:
       rel: me
   - title: Ur Little Secret
     label:
     svg: images/logo.ur-little-secret.white.svg
+    class: light
     url: https://www.urlittlesecret.com/violetrollergirl
     anchor_attributes:
       rel: me

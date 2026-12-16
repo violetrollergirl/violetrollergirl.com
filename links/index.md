@@ -10,7 +10,7 @@ title: Links
         {% if group.description %}<p>{{ group.description | markdownify }}</p>{% endif %}
         <ul class="icons">
             {% for item in group.items %}{% assign item_url_first_char = item.url | slice: 0, 1 %}
-            <li id="links-{{ item.title | slugify }}">
+            <li id="links-{{ item.title | slugify }}" class="{{ item.class | join: " " }}">
                 {% if item.icon %}
                 <a href="{{ item.url }}" title="{{ item.title }}"
                     class="icon fa-2x fa-solid fa-{{ item.icon | downcase }}"
