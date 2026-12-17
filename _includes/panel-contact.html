@@ -19,12 +19,12 @@ The "contact" page, as a panel.
             </li>
             <li id="contact-info-concierge-email">
                 <a id="contact-concierge-email" class="icon fa-brands fa-envelope fa-4x" href="{% include mailto-booking.url address=site.booking.ai_concierge.email %}" title="Email">
-                    <span class="label icon-label">Email<br />({{ site.booking.ai_concierge.email }})</span>
+                    <span class="label icon-label">Email<span class="helptext">({{ site.booking.ai_concierge.email }})</span></span>
                 </a>
             </li>
             <li id="contact-info-concierge-whatsapp">
                 <a id="contact-concierge-whatsapp" class="icon fa-brands fa-square-whatsapp fa-4x" href="{% include whatsapp-booking.url address=site.booking.ai_concierge.whatsapp %}">
-                    <span class="label icon-label">WhatsApp<br />({{ site.booking.ai_concierge.whatsapp }})</span>
+                    <span class="label icon-label">WhatsApp<span class="helptext">({{ site.booking.ai_concierge.whatsapp }})</span></span>
                 </a>
             </li>
             <li id="contact-info-concierge-telegram">
@@ -465,39 +465,39 @@ The "contact" page, as a panel.
         <ul id="direct-contact-links-list"  class="contact-links-list icons">
             <li>
                 <a id="contact-link-signal" class="icon fa-brands fa-signal-messenger fa-4x" href="{% include signal-booking.url %}" title="Signal">
-                    <span class="label icon-label">Signal (Bookings Only)<br />({{ site.booking.signal.username }})</span>
+                    <span class="label icon-label">Signal (Bookings Only)<span class="helptext">({{ site.booking.signal.username }})</span></span>
                 </a>
             </li>
             <li>
                 <a id="contact-link-signal-other" class="icon fa-brands fa-signal-messenger fa-4x" href="{{ site.contact.signal.url }}" title="Signal">
-                    <span class="label icon-label">Signal (All Other)<br />({{ site.contact.signal.username }})</span>
+                    <span class="label icon-label">Signal (All Other)<span class="helptext">({{ site.contact.signal.username }})</span></span>
                 </a>
             </li>
             <li>
                 <a id="contact-link-email" class="icon fa-brands fa-envelope fa-4x" href="{% include mailto-booking.url address=site.contact.email %}" title="Email">
-                    <span class="label icon-label">Email<br />({{ site.contact.email }})</span>
+                    <span class="label icon-label">Email<span class="helptext">({{ site.contact.email }})</span></span>
                 </a>
             </li>
             <li id="contact-info-whatsapp">
                 <a id="contact-link-whatsapp" class="icon fa-brands fa-whatsapp fa-4x" href="{% include whatsapp-booking.url address=site.contact.whatsapp %}" title="WhatsApp">
-                    <span class="label icon-label">WhatsApp<br />({{ site.contact.whatsapp }})</span>
+                    <span class="label icon-label">WhatsApp<span class="helptext">({{ site.contact.whatsapp }})</span></span>
                 </a>
             </li>
             <li>
                 <a id="contact-link-sms" class="icon fa-brands fa-comment-sms fa-4x" href="{% include sms-booking.url %}" title="Text/SMS">
-                    <span class="label icon-label">Text/SMS<br />({{ site.contact.sms.vanity }})</span>
+                    <span class="label icon-label">Text/SMS<span class="helptext">({{ site.contact.sms.vanity }})</span></span>
                 </a>
             </li>
             <li>
                 <a id="contact-link-zcash" class="icon fa-brands fa-4x" href="zcash:{{ site.contact.zcash.address }}?memo=Hi%2C%20Violet%2E" title="Zcash"
                     style="width: 100px">
                     <img src="{% link images/logo.zcash.black.svg %}" alt="" />
-                    <span class="label icon-label">Zcash<br />(message via memo)</span>
+                    <span class="label icon-label">Zcash<span class="helptext">(message via memo)</span></span>
                 </a>
             </li>
             <li>
                 <a id="contact-link-xmpp" class="icon fa-brands fa-xmpp fa-4x" href="{% include xmpp-booking.url %}" title="Jabber/XMPP">
-                    <span class="label icon-label">Jabber/XMPP<br />({{ site.contact.xmpp.jid }})</span>
+                    <span class="label icon-label">Jabber/XMPP<span class="helptext">({{ site.contact.xmpp.jid }})</span></span>
                 </a>
             </li>
             <li>

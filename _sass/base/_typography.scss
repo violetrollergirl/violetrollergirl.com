@@ -192,8 +192,13 @@ hr {
 }
 
 .icons span.label.icon-label {
-  font-size: xx-small;
+  font-size: .15em;
   line-height: 25px;
+}
+
+.icons span.label.icon-label .helptext {
+  display: block;
+  font-size: .8em;
 }
 
 *:not(.panel, #wrapper, #gallery):target {
