@@ -216,6 +216,15 @@
       accepted: true
       proof_url: https://tryst.link/bdsm/priestessepiphany#contact
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.bdsm.priestessepiphany.png
+- name: Remi Taylor
+  url: https://RemiTaylor.me
+  photo:
+  home_city: New York, NY, USA
+  deposit_methods:
+    ZEC:
+      accepted: true
+      proof_url: https://RemiTaylor.me/contact/
+      proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/remitaylor.me.png
 - name: Sylvia Glade
   url: https://SylviaGlade.com
   photo:

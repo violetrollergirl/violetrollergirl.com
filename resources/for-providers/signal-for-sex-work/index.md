@@ -194,6 +194,7 @@ My recommendations:
     - You can always adjust or remove this timer for future messages or other conversations.
 - Remember that this is a *request* and your recipient may still keep their own [chat backups](https://support.signal.org/hc/en-us/articles/360007059752-Backup-and-Restore-Messages){:target="_blank"}.
     - If you want to [further request that your recipient does not retain copies of your disappearing messages](https://signal.org/blog/introducing-secure-backups/#:~:text=excluding%20view-once%20messages%20and%20messages%20scheduled%20to%20disappear%20within%20the%20next%2024%20hours){:target="_blank"}, your disappearing message timer must be set to a duration shorter than 24 hours.
+- Consider also enabling [automatic deletion of messages from your device after a certain timeframe or conversation length limit](https://support.signal.org/hc/en-us/articles/360049673331-Storage-Management){:target="_blank"}.
 
 ### Omit message content from notifications
 
