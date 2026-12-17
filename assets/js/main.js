@@ -180,6 +180,7 @@ layout: none
         // Links from Rates page create dynamic URLs that are read
         // by the contact form when loaded.
         $('a.booking-link').on('click', function (e) {
+            e.preventDefault();
             var inquiryParams = new URLSearchParams();
             inquiryParams.set(
                 'booking-inquiry-prospect-preferred-screening-method',
