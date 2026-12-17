@@ -22,6 +22,8 @@
   --border: #f1cfe3;
   --text: #2a1030;
   --text-dim: #6d4f78;
+  --headline-pink: #e6197f;
+  --headline-violet: #7a2bd6;
   --pink: #e6197f;
   --violet: #7a2bd6;
   --gold: #f5a800;
@@ -59,6 +61,8 @@
     --border: #4a2560;
     --text: #fff0fa;
     --text-dim: #cfaadd;
+    --headline-pink: #ff4fa3;
+    --headline-violet: #b98cff;
     --pink: #ff4fa3;
     --violet: #b98cff;
     --gold: #ffc83d;
@@ -358,4 +362,20 @@ input[type="checkbox"]:required:invalid + label:before,
 input[type="radio"]:required:invalid + label:before {
   background: rgba(var(--invalid-rgb), var(--invalid-tint));
   box-shadow: 0 0 0 2px var(--invalid);
+}
+
+/* Headline font and pink/violet gradient */
+h1, h2, h3, h4, h5, h6,
+#header h1 {
+    font-family: "Fredoka", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-image: linear-gradient(90deg, var(--headline-pink), var(--headline-violet));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* Keep linked headlines from turning teal on hover */
+h1 a:hover, h2 a:hover, h3 a:hover,
+h4 a:hover, h5 a:hover, h6 a:hover {
+    color: transparent !important;
 }
