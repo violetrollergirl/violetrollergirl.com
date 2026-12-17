@@ -44,7 +44,6 @@ Many good escort mall ad sites allow you to search for providers by specific key
     [`BTC`](https://tryst.link/search?loc=%3AAnywhere&q=btc){:.button target="_blank"}
     [`Zcash`](https://tryst.link/search?loc=%3AAnywhere&q=zcash){:.button target="_blank"}
     [`ZEC`](https://tryst.link/search?loc=%3AAnywhere&q=zec){:.button target="_blank"}
-    [`Dash`](https://tryst.link/search?loc=%3AAnywhere&q=dash){:.button target="_blank"}
     [`Monero`](https://tryst.link/search?loc=%3AAnywhere&q=monero){:.button target="_blank"}
     [`XMR`](https://tryst.link/search?loc=%3AAnywhere&q=xmr){:.button target="_blank"}
 
