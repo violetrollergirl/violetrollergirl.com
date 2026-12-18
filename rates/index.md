@@ -14,8 +14,8 @@ featured_image:
 <p>I offer <a href="#rates-add-ons-and-online">social-only or virtual (online)</a>, <a href="#rates-gfe-fs">traditional <abbr title="Girlfriend Experience">GFE</abbr></a>, and <a href="#rates-pro-sub-kinky">pro-submissive/kinky GFE</a> companionship. Rates shown here are for my <a href="{% link about/tech-spec/home-cities/index.md %}">home city</a>. I may offer Cost-of-Living (COL) rate adjustments while <a href="{% link tours/index.html %}">touring</a>; please ask about this when inquiring, and be ready to show me proof of residency during <a href="{% link _faq/screening/screening-process.md %}" title="Learn about {{ site.title }}'s safety screening process.">safety screening</a>.</p>
 <p class="button-container">
     <a href="#rates-add-ons-and-online" class="button"><span class="icon fa-solid fa-coffee"></span> Social &amp; Virtual rates</a>
-    <a href="#rates-gfe-fs" class="button"><span class="icon fa-solid fa-venus"></span> GFE FS rates</a>
-    <a href="#rates-pro-sub-kinky" class="button"><span class="icon fa-solid fa-handcuffs"></span> Pro-sub/kinky GFE rates</a>
+    <a href="#rates-gfe-fs" class="button"><span class="icon fa-solid fa-heart"></span> GFE FS rates</a>
+    <a href="#rates-pro-sub-kinky" class="button"><span class="icon fa-solid fa-hands-bound"></span> Pro-sub/kinky GFE rates</a>
 </p>
 <div class="inner split">
     {% for menu in site.data.fee_schedule %}
