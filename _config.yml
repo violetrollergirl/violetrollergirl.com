@@ -24,8 +24,14 @@ featured_image:
   url: /images/rollergirl-cyberpunk-banner.jpg
 
 include:
-  - .well-known
   - .security-policy
+  - .well-known
+exclude:
+  - .bundle
+  - .ruby-version
+  - Gemfile
+  - Gemfile.lock
+  - vendor
 
 ###
 # Contact details and booking templates.

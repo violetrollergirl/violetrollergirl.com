@@ -4,6 +4,9 @@
   url: https://VioletRollergirl.com
   photo: images/rollergirl-on-knees-in-skates.webp
   home_city: New York, NY, USA
+  gender:
+    presentation: woman
+    trans: true
   deposit_methods:
     ZEC:
       accepted: true
@@ -20,6 +23,9 @@
   url: https://AikoChimera.com
   photo:
   home_city: Chicago, IL, USA
+  gender:
+    presentation: woman
+    trans: false
   deposit_methods:
     ZEC:
       accepted: true
@@ -29,6 +35,9 @@
   url: https://linktr.ee/alexharlowe
   photo:
   home_city: Seattle, WA, USA
+  gender:
+    presentation: woman
+    trans: false
   deposit_methods:
     ZEC:
       accepted: true
@@ -38,6 +47,9 @@
   url: https://bsky.app/profile/Comelydelights.bsky.social
   photo:
   home_city: New York, NY, USA
+  gender:
+    presentation: woman
+    trans: false
   deposit_methods:
     ZEC:
       accepted: true
@@ -47,6 +59,9 @@
   url: https://AWayWithAvery.com
   photo: images/partner.icon.avery-angel.webp
   home_city: Philadelphia, PA, USA
+  gender:
+    presentation: woman
+    trans: true
   deposit_methods:
     ZEC:
       accepted: true
@@ -60,6 +75,9 @@
 - name: Bianca Deluca
   url: https://bsky.app/profile/biancadeluca.bsky.social
   photo:
+  gender:
+    presentation: woman
+    trans: false
   deposit_methods:
     ZEC:
       accepted: true
@@ -69,6 +87,9 @@
   url: https://BiancaStone.xyz
   photo:
   home_city: New York, NY, USA
+  gender:
+    presentation: woman
+    trans: false
   deposit_methods:
     ZEC:
       accepted: true
@@ -77,6 +98,9 @@
 - name: Christina Blair
   url: https://MeetChristinaBlair.com
   photo:
+  gender:
+    presentation: woman
+    trans: false
   deposit_methods:
     ZEC:
       accepted: true
@@ -86,6 +110,9 @@
   url: https://bsky.app/profile/xcreatorx.bsky.social
   photo:
   home_city: New York, NY, USA
+  gender:
+    presentation: woman
+    trans: false
   deposit_methods:
     ZEC:
       accepted: true
@@ -95,6 +122,9 @@
   url: https://DollAki.com
   photo:
   home_city: Vancouver, BC, Canada
+  gender:
+    presentation: woman
+    trans: true
   deposit_methods:
     ZEC:
       accepted: true
@@ -104,6 +134,9 @@
   url: https://MeetElenaMarchetti.com
   photo:
   home_city: Chicago, IL, USA
+  gender:
+    presentation: woman
+    trans: false
   deposit_methods:
     ZEC:
       accepted: true
@@ -113,6 +146,9 @@
   url: https://EveVel.love
   photo:
   home_city: Boston, MA, USA
+  gender:
+    presentation: woman
+    trans: false
   deposit_methods:
     ZEC:
       accepted: true
@@ -122,6 +158,9 @@
   url: https://MeetEvieNYC.com
   photo:
   home_city: New York, NY, USA
+  gender:
+    presentation: woman
+    trans: false
   deposit_methods:
     ZEC:
       accepted: true
@@ -131,6 +170,9 @@
   url: https://HeatherRioux.bz
   photo:
   home_city: Portland, OR, USA
+  gender:
+    presentation: woman
+    trans: false
   deposit_methods:
     ZEC:
       accepted: true
@@ -140,6 +182,9 @@
   url: https://OnlyImogen.com
   photo:
   home_city: New York, NY, USA
+  gender:
+    presentation: woman
+    trans: false
   deposit_methods:
     ZEC:
       accepted: true
@@ -148,6 +193,9 @@
 - name: Jade Skye
   url: https://Hi-Jade-Skye.com
   photo:
+  gender:
+    presentation: woman
+    trans: false
   deposit_methods:
     ZEC:
       accepted: true
@@ -157,6 +205,9 @@
   url: https://JulietJae.ch
   photo:
   home_city: New York, NY, USA
+  gender:
+    presentation: woman
+    trans: false
   deposit_methods:
     ZEC:
       accepted: true
@@ -170,6 +221,9 @@
 - name: Lauren Love
   url: https://tryst.link/escort/laurennyc
   home_city: New York, NY, USA
+  gender:
+    presentation: woman
+    trans: false
   deposit_methods:
     ZEC:
       accepted: true
@@ -178,14 +232,32 @@
 - name: Lilac
   url: https://tryst.link/escort/lilachoney
   home_city: New York, NY, USA
+  gender:
+    presentation: non-binary
+    trans: true
   deposit_methods:
     ZEC:
       accepted: true
       proof_url: https://tryst.link/escort/lilachoney#policies
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.lilachoney.png
+- name: Leo Mars
+  url: https://MxLeoMars.com
+  photo:
+  home_city: Portland, OR, USA
+  gender:
+    presentation: man
+    trans: false
+  deposit_methods:
+    ZEC:
+      accepted: true
+      proof_url: https://mxleomars.com/prices#payment
+      proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/mxleomars.com.png
 - name: Lozenge
   url: https://DateLozenge.com
   home_city: San Francisco, CA, USA
+  gender:
+    presentation: woman
+    trans: false
   deposit_methods:
     ZEC:
       accepted: true
@@ -194,6 +266,9 @@
 - name: Maddy Foxglove
   url: https://campsite.bio/maddyfoxglove
   home_city: San Francisco, CA, USA
+  gender:
+    presentation: woman
+    trans: true
   deposit_methods:
     ZEC:
       accepted: true
@@ -202,6 +277,9 @@
 - name: Mystie Bliss
   url: https://tryst.link/escort/mystie-bliss
   home_city: Olympia, WA, USA
+  gender:
+    presentation: woman
+    trans: false
   deposit_methods:
     ZEC:
       accepted: true
@@ -211,6 +289,9 @@
   url: https://PriestessEpiphany.com
   photo:
   home_city: New York, NY, USA
+  gender:
+    presentation: woman
+    trans: false
   deposit_methods:
     ZEC:
       accepted: true
@@ -220,6 +301,9 @@
   url: https://RemiTaylor.me
   photo:
   home_city: New York, NY, USA
+  gender:
+    presentation: woman
+    trans: false
   deposit_methods:
     ZEC:
       accepted: true
@@ -229,6 +313,9 @@
   url: https://SylviaGlade.com
   photo:
   home_city: New York, NY, USA
+  gender:
+    presentation: woman
+    trans: false
   deposit_methods:
     ZEC:
       accepted: true
@@ -238,6 +325,9 @@
   url: https://VanessaRoseNYC.com
   photo:
   home_city: New York, NY, USA
+  gender:
+    presentation: woman
+    trans: false
   deposit_methods:
     ZEC:
       accepted: true
@@ -247,6 +337,9 @@
   url: https://WinterLeigh.net
   photo:
   home_city: Providence, RI, USA
+  gender:
+    presentation: woman
+    trans: false
   deposit_methods:
     ZEC:
       accepted: true

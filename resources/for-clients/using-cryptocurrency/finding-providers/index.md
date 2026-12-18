@@ -66,6 +66,7 @@ The *only* thing being listed here means is that they say they accept Zcash. To 
         <th>Home city</th>
         <th>Deposit methods</th>
         <th>Payment methods</th>
+        <th>(Trans?)Gender</th>
     </tr>
 </thead>
 <tbody>
@@ -96,6 +97,9 @@ The *only* thing being listed here means is that they say they accept Zcash. To 
             {% include provider-data-cell-item.html method=method %}
             {% endfor %}
             </ul>
+        </td>
+        <td>
+            {% if provider.gender.trans %}trans {% endif %}{{ provider.gender.presentation }}
         </td>
     </tr>
 {% endfor %}
