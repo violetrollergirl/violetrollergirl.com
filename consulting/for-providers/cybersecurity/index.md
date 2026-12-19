@@ -8,8 +8,6 @@ featured_image:
   alt:
   url: images/gallery-originals/upskirt-in-car-with-laptop-stickers.jpg
 redirect_from:
-  - /consulting
-  - /consulting/
   - /consulting/for-providers
   - /consulting/for-providers/
 last_modified: Mon Nov 23 12:46:02 EST 2026

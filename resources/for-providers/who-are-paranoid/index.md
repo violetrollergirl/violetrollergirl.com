@@ -4,7 +4,7 @@ description: >
   You (probably) don't need to read this.
 featured_image:
   alt:
-  url: resources/for-providers/who-are-paranoid/business-card.your-favorite-hookers-favorite-hacker.webp
+  url: images/business-card.your-favorite-hookers-favorite-hacker.webp
 prev: resources/for-providers/
 next: resources/for-providers/who-are-paranoid/securing-your-mobile-phone/
 last_modified: Fri May 15 16:53:31 EDT 2026
