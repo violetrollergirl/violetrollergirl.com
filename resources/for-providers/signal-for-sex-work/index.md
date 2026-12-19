@@ -7,6 +7,17 @@ description: >
 featured_image:
   alt:
   url: images/gallery-originals/privacy-professional-crypto-kitty-girl.jpg
+card:
+  icon: shield-halved
+  tags:
+    - Guide
+    - free
+  desc: >
+    Signal is the clear winner for balancing client adoption,
+    communications security, and ease of use. Beyond the basics,
+    here are the extra privacy features and advanced settings worth
+    setting up for work.
+  anchor_text: Signal for Sex Work
 prev: resources/for-providers/
 next: colophon/
 last_modified: Tue Oct 20 21:41:26 EDT 2026

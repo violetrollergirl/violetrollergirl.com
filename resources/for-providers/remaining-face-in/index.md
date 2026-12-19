@@ -6,6 +6,16 @@ description: >
 featured_image:
   alt:
   url: images/gallery-originals/floral-skater-mesh-top-dress-and-leather-jacket.jpeg
+card:
+  icon: mask
+  tags:
+    - Guide
+    - free
+  desc: >
+    How to stay safe and pseudonymous online amid increasing state
+    surveillance and AI-powered facial recognition, written to help
+    face-in colleagues stay face-in as long as they want to.
+  anchor_text: Remaining face-in
 prev: /resources/for-providers/signal-for-sex-work/
 next: /colophon/
 last_modified: Sun May  3 00:21:20 EDT 2026

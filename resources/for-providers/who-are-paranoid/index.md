@@ -5,6 +5,8 @@ description: >
 featured_image:
   alt:
   url: images/business-card.your-favorite-hookers-favorite-hacker.webp
+card:
+  publish: false
 prev: resources/for-providers/
 next: resources/for-providers/who-are-paranoid/securing-your-mobile-phone/
 last_modified: Fri May 15 16:53:31 EDT 2026

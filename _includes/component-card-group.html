@@ -2,13 +2,15 @@
     <div class="offer-grid">
 
         {% for card in include.cards %}
-            {% include component-card.html
-                title=card.title icon=card.card.icon
-                tags=card.card.tags
-                description=card.card.desc
-                url=card.url
-                anchor_text=card.card.anchor_text
-            %}
+            {% if card.card.publish != false %}
+                {% include component-card.html
+                    title=card.title icon=card.card.icon
+                    tags=card.card.tags
+                    description=card.card.desc
+                    url=card.url
+                    anchor_text=card.card.anchor_text
+                %}
+            {% endif %}
         {% endfor %}
 
     </div>

@@ -16,7 +16,7 @@ redirect_from:
 
 # {{ site.title}}'s Resources for Clients
 
-This page lists resources I've created to help clients. I also highly recommend the [Good Client Guide](https://goodclientguide.com/){:target="_blank"} and the [Satisfaction Project](https://www.satisfactionproject.com/){:target="_blank"}, two excellent client education websites.
+Everything from booking to payment, so you can stay safe, stay discreet, and have fun. 
 
 {% assign pages = "" | split: "," %}
 {% assign current_parts = page.url | split: "/" %}
@@ -29,6 +29,8 @@ This page lists resources I've created to help clients. I also highly recommend 
 {% endfor %}
 
 {% include component-card-group.html cards=pages %}
+
+I also highly recommend the [Good Client Guide](https://goodclientguide.com/){:target="_blank"}, an excellent client education website.
 
 {:.button-container}
 {% include link-as-button.md anchor_text="<span class='fa-icon fa-solid fa-scroll'></span> All Resources" url="/resources/" %}

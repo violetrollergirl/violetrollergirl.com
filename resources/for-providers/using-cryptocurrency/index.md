@@ -3,13 +3,24 @@ title: Using Cryptocurrency (for Sex Workers)
 description: >
     A series of articles written for providers about why and how
     to use privacy-preserving cryptocurrencies like Zcash and Monero.
-next: resources/for-providers/using-cryptocurrency/primer/
-prev: resources/for-providers/
 featured_image:
   alt: >
     Violet takes a mirror selfie of herself wearing a t-shirt with a
     cryptocurrency slogan, "Come and take it!"
   url: images/gallery-originals/come-and-take-it-t-shirt-in-all-black.jpg
+card:
+  icon: wallet
+  tags:
+    - Guide
+    - free
+  desc: >
+    Most of the “crypto” sector isn’t built for us, but a sliver of it
+    is really powerful. These articles explain the real benefits of the
+    good parts, and how to use them in your day-to-day dealings as a
+    sex worker.
+  anchor_text: Sex Workers&rsquo; Crypto Guide
+next: resources/for-providers/using-cryptocurrency/primer/
+prev: resources/for-providers/
 last_modified: Wed Sep 30 17:40:19 EDT 2026
 ---
 
