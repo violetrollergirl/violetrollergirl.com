@@ -1,0 +1,13 @@
+{% comment %}
+Pull out the child pages from the current level of the URL path hierarchy
+and assign it to a local variable.
+{% endcomment %}
+{% assign child_pages = "" | split: "," %}
+{% assign current_parts = page.url | split: "/" %}
+{% assign child_depth = current_parts.size | plus: 1 %}
+{% for p in site.pages %}
+{% assign p_parts = p.url | split: "/" %}
+{% if p.title and p.url contains page.url and p.url != page.url and p_parts.size == child_depth %}
+{% assign child_pages = child_pages | push: p %}
+{% endif %}
+{% endfor %}

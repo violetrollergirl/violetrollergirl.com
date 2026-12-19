@@ -7,6 +7,15 @@ description: >
 featured_image:
   alt:
   url: images/gallery-originals/easy-breezy-beautiful-country-girl.jpg
+card:
+  icon: umbrella
+  tags:
+    - Guides
+    - free
+  desc: >
+    Articles for fellow providers on cryptocurrency, Signal, staying
+    face-in, and more, drawn from my years in the industry.
+  anchor_text: Resources for providers
 prev: resources/
 last_modified: Tue Dec 30 20:23:18 EST 2025
 redirect_from:
@@ -18,17 +27,8 @@ redirect_from:
 
 Thorough, stand-alone articles on money, messaging, and staying private online written for sex workers, by a sex worker.
 
-{% assign pages = "" | split: "," %}
-{% assign current_parts = page.url | split: "/" %}
-{% assign child_depth = current_parts.size | plus: 1 %}
-{% for p in site.pages %}
-{% assign p_parts = p.url | split: "/" %}
-{% if p.url contains page.url and p.url != page.url and p_parts.size == child_depth %}
-{% assign pages = pages | push: p %}
-{% endif %}
-{% endfor %}
-
-{% include component-card-group.html cards=pages %}
+{% include child-pages.liquid %}
+{% include component-card-group.html cards=child_pages %}
 
 I also offer individualized attention in 1-on-1 [consulting]({% link consulting/index.html %}) sessions at sliding scale rates.
 

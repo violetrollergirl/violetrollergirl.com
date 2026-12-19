@@ -7,6 +7,15 @@ description: >
 featured_image:
   alt:
   url: images/gallery-originals/hello-kitty-panties.jpg
+card:
+  icon: user-tie
+  tags:
+    - Guides
+    - free
+  desc: >
+    Guides on booking, discretion, messaging, and paying, so you can
+    stay safe and have fun with your favorite sex workers.
+  anchor_text: Resources for clients
 prev: resources/
 next: resources/for-clients/booking-guide
 redirect_from:
@@ -18,17 +27,8 @@ redirect_from:
 
 Everything from booking to payment, so you can stay safe, stay discreet, and have fun. 
 
-{% assign pages = "" | split: "," %}
-{% assign current_parts = page.url | split: "/" %}
-{% assign child_depth = current_parts.size | plus: 1 %}
-{% for p in site.pages %}
-{% assign p_parts = p.url | split: "/" %}
-{% if p.url contains page.url and p.url != page.url and p_parts.size == child_depth %}
-{% assign pages = pages | push: p %}
-{% endif %}
-{% endfor %}
-
-{% include component-card-group.html cards=pages %}
+{% include child-pages.liquid %}
+{% include component-card-group.html cards=child_pages %}
 
 I also highly recommend the [Good Client Guide](https://goodclientguide.com/){:target="_blank"}, an excellent client education website.
 
