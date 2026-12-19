@@ -1,0 +1,15 @@
+<section class="offer-group" id="{{ include.id }}">
+    <div class="offer-grid">
+
+        {% for card in include.cards %}
+            {% include component-card.html
+                title=card.title icon=card.card.icon
+                tags=card.card.tags
+                description=card.card.desc
+                url=card.url
+                anchor_text=card.card.anchor_text
+            %}
+        {% endfor %}
+
+    </div>
+</section>

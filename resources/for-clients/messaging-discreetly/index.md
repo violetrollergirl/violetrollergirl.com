@@ -7,6 +7,13 @@ description: >
 featured_image:
   alt:
   url: images/gallery-originals/black-dress-gold-jewelry-in-rainy-bar-patio.jpg
+card:
+  icon: comment-dots
+  tags:
+    - Privacy guide
+  desc: >
+    A lot of uninformed clients make rookie mistakes when trying to keep messages between us. Here are my favorite ways to keep messages private and our remote interactions discreet.
+  anchor_text: How to message discreetly
 prev: resources/for-clients/discretion-maxxing/
 next: resources/for-clients/using-cryptocurrency/
 last_modified: Wed May 20 09:03:57 EDT 2026

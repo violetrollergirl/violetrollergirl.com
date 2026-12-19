@@ -3,11 +3,20 @@ title: Discretion-maxxing, or How To Find, Book, and Pay Escorts Completely Secr
 description: >
   Learn to book an escort without anyone knowing you did that.
   Or, how to actually stay down low with a pro, like a pro.
-prev: resources/for-clients/booking-guide/
-next: resources/for-clients/messaging-discreetly/
 featured_image:
   alt:
   url: images/gallery-originals/poolside-lounging-in-mumbai-wearing-bikini.webp
+card:
+  icon: user-secret
+  tags:
+    - Privacy guide
+  desc: >
+    How to find, book, and pay escorts completely secretly. If you want
+    to book without anyone on the Internet knowing (except the
+    companion you&rsquo;re meeting), do it the way I show you here.
+  anchor_text: Discretion-maxxing
+prev: resources/for-clients/booking-guide/
+next: resources/for-clients/messaging-discreetly/
 last_modified: Tue Sep 29 04:33:00 EDT 2026
 ---
 

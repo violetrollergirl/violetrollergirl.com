@@ -6,6 +6,16 @@ description: >
 featured_image:
   alt:
   url: images/gallery-originals/kneeling-in-clawfoot-bathtub.jpg
+card:
+  icon: calendar-check
+  tags:
+    - Start here
+  desc: >
+    One of my favorite things about being a trans provider is sharing
+    moments of discovery with you. To experience that, you must first
+    book me, and many people who try fumble their chance. This guide
+    makes sure that won’t be how our story ends.
+  anchor_text: How to book me
 prev: resources/for-clients/
 next: resources/for-clients/discretion-maxxing/
 last_modified: Wed Aug 12 20:46:39 EDT 2026

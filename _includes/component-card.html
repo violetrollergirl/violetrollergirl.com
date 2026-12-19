@@ -1,0 +1,11 @@
+<article class="offer" id="{{ include.title | slugify }}">
+    <div class="offer-head">
+        <span class="offer-icon icon fa-solid fa-{{ include.icon }}" aria-hidden="true"></span>
+        <div class="offer-titles">
+            <h3>{{ include.title }}</h3>
+            <p class="offer-tag">{{ include.tags }}</p>
+        </div>
+    </div>
+    <p>{{ include.description }}</p>
+    <a class="button" href="{{ include.url }}">{{ include.anchor_text }}</a>
+</article>

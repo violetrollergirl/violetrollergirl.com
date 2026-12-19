@@ -6,6 +6,13 @@ description: >
 featured_image:
   alt:
   url: images/gallery-originals/kneeling-on-the-beach-in-bikini.jpg
+card:
+  icon: coins
+  tags:
+    - Payment guide
+  desc: >
+    Crypto is a popular way to pay providers, and offers powerful privacy and security benefits. These explainers get you set up to send payments from your wallet or accounts as quickly and simply as possible.
+  anchor_text: How to pay in crypto
 prev: resources/for-clients/
 next: resources/for-clients/using-cryptocurrency/quick-start/
 last_modified: Wed Nov 25 23:46:59 EST 2026
