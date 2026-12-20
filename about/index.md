@@ -11,8 +11,9 @@ featured_image:
 ---
 
 <header id="Hero">
-    <h2>Hello, friend (with <a href="{% link rates/index.md %}">benefits</a>)! I'm Violet.</h2>
-    <h3>If you're curious, yes, I live on my rollerblades&hellip;but <a href="#{{ site.title | slugify }}">I do know when to take them off</a>. ;)</h3>
+    <h2 id="{{ site.title | slugify }}">Hi! I'm {{  site.title | split: " " | first }}.</h2>
+    {% comment %} Maybe use `_data/taglines.yaml` for this? {% endcomment %}
+    <h3>Submissive power princess, sinfully skilled at skin-craft.</h3>
     <p class="align-center">
         <a href="#{{ site.title | slugify }}" title="Enter my Web site">
             <img loading="lazy" src="{% link images/rollergirl-cyberpunk-banner.jpg %}" alt="" />
@@ -21,7 +22,6 @@ featured_image:
 </header><!-- #Hero -->
 <div class="inner split">
     <div>
-        <h2 id="{{ site.title | slugify }}">{{  site.title }}</h2>
         <p>Tired of wondering what your fantasies feel like and longing for a companion equally excited about exploring them? I was formally trained as a boy, but I might actually be the girl of your dreams!</p>
         <p>Brilliant, bubbly, and beautiful, I don't wait to be entertained; I'll make the first move, get you laughing, and invite you into the moment with grace and without pressure.</p>
         <p>It's okay if I'm your "first" because, don't worry, you wouldn't be mine!</p>
