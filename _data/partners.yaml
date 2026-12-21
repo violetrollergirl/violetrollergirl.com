@@ -135,8 +135,12 @@
     - She
     - Her
   photos:
+    - url: https://assets.zyrosite.com/YanJnenpzBiXNa28/blur-07012026-08-uhbkm14Vyh3sZlkT.jpeg
+    - url: https://assets.zyrosite.com/YanJnenpzBiXNa28/facetune_07-06-2026-14-59-33-iqxahjaLtH9cZPgN.jpg
     - url: images/partner.icon.emberlyn-slade.webp
       alt: Profile photo of Emberlyn Slade
+    - url: https://assets.zyrosite.com/YanJnenpzBiXNa28/blur-29032026-055-7vZ856bLUheGqgHt.jpg
+    - url: https://assets.zyrosite.com/YanJnenpzBiXNa28/facetune_29-03-2026-22-00-22-LcIAdid05hm5T9f1.jpg
   urls:
     - url: https://emberlynslade.com/
       icon: globe
@@ -192,6 +196,8 @@
   photos:
     - url: images/partner.icon.apex.jpg
       alt: Profile photo of Master Apex
+    - url: https://images.squarespace-cdn.com/content/v1/67d1e106f90e0f12dc2878f2/e6d61a93-fa31-4c59-a475-54f4ffb7ad13/PixelVixenImaging_Apex_110924_MG_1665+copy.jpg
+    - url: https://images.squarespace-cdn.com/content/v1/67d1e106f90e0f12dc2878f2/0999d5fe-9cef-4194-9615-71d4656fe05d/PixelVixenImaging_Apex_062324_MG_8691+copy.jpg
   urls:
     - url: https://callmeapex.com/
       icon: globe
