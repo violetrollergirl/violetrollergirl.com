@@ -53,7 +53,7 @@ The following is an alphabetized list of providers who advertise the fact that t
 
 **I do not intend inclusion on this list to imply anything about the professionalism, discretion, or reliability of the named provider.**
 
-The *only* thing being listed here means is that they say they accept Zcash. To find providers I personally work with, see my [friends and duos page]({% link friends/index.md %}).
+The *only* thing being listed here means is that they say they accept Zcash. To find providers I personally work with, see my [friends and duos page]({% link friends/index.html %}).
 
 {% assign providers = site.data.providers | where_exp: "item", "item.deposit_methods.ZEC.accepted == true" | sort: "name" %}
 <table id="table-providers-zec">

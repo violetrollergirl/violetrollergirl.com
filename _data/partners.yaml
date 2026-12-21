@@ -1,7 +1,21 @@
 ---
 - name: Anika Mars
   tagline: Expansively deviant, svelte domina of the redder star
-  photo: images/partner.icon.anika-mars.jpg
+  tags:
+    - Fetish
+    - Kink
+    - Disability-aware
+    - Trauma-informed
+  gender: Woman
+  pronouns:
+    - She
+    - Her
+  roles:
+    - Dominant
+  photos:
+    - url: images/partner.icon.anika-mars.jpg
+      alt: Profile photo of Anika Mars
+    - url: https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=799,fit=crop/9SParNhudTcsp29r/img_6476-sEtlqz3X0AKdBvOU.jpeg
   urls:
     - url: https://AnikaMars.com/
       icon: globe
@@ -14,8 +28,17 @@
 
 - name: Ashley Paige
   tagline: Fierce daddy dominatrix
-  photo: images/partner.icon.ashley-paige.jpg
-  images:
+  tags:
+    - Fetish
+    - Kink
+    - Endurance play
+    - Psychological play
+  roles:
+    - Dominant
+  photos:
+    - url: images/partner.icon.ashley-paige.jpg
+      alt: Profile photo of Ashley Paige
+    - url: https://images.squarespace-cdn.com/content/v1/60245e91254ea15c2e2b0900/1613111451209-SITBK6SYQS5JUFKM1W92/_A0A7217.jpg
   urls:
     - url: https://ServeMeBit.ch
       icon: globe
@@ -30,16 +53,26 @@
 
 - name: Avery Angel
   tagline: A flirty and dirty angelic trans adventure
-  photo: images/partner.icon.avery-angel.webp
-  images:
+  tags:
+    - Sensual
+    - Playful
+    - Snuggles
+  gender: Trans woman
+  pronouns:
+    - She
+    - Her
+  roles:
+    - Switch
+  photos:
+    - url: https://awaywithavery.com/images/avatar.jpg
+      alt: Profile photo of Avery Angel
+    - url: images/partners/avery.1.jpg
+    - url: images/partners/avery.2.jpg
+    - url: images/partner.icon.avery-angel.webp
     - url: images/resized/partner.duo.avery-angel.wine-glass.jpg
-      alt: >-
-        Avery (right) and Violet (left) grin at the camera while in their dungeon
-        as Vi sips a red beverage from a stemmed wine glass. (It's probbably wine.)
+      alt: Avery (right) and Violet (left) grin at the camera while in their dungeon as Vi sips a red beverage from a stemmed wine glass. (It's probably wine.)
     - url: images/gallery-originals/Avery-and-Violet-sitting-together.jpg
-      alt: >-
-        Avery (left) and Violet (right) sit on the grass as Violet is on the phone
-        giving Avery's selfie the victory (V) sign.
+      alt: Avery (left) and Violet (right) sit on the grass as Violet is on the phone giving Avery's selfie the victory (V) sign.
   urls:
     - url: https://awaywithavery.com/
       icon: globe
@@ -55,35 +88,19 @@
   bio: >-
     At 6'0" (without heels!), you'll look up into Avery's eyes to see an angel with a dash of devil&mdash;and something extra down below! Switchy, sexy, and spunky, she enjoys the sweetness of snuggles and the rawness of naughtiness. Either way, she adds the perfect spice to make things feel extra nice!
 
-- name: Master Apex
-  tagline: Devious Pro-Dominant of NYC
-  photo: images/partner.icon.apex.jpg
-  urls:
-    - url: https://callmeapex.com/
-      icon: globe
-      anchor_text: Website
-    - url: https://tryst.link/bdsm/masterapex
-      icon: rectangle-ad
-      anchor_text: Tryst
-  bio: >-
-    Playfully controlling and seductively sadistic, Master Apex is that rare BDSM dominant who is at once devious and mischevious yet empathic and caring. Apex draws out your darkest desires, and is unmatched at turning Hell into Heaven&mdash;and back again.
-
-#- name: Eve Laurie
-#  tagline: Fun firecracker and fellow incorrigible slut
-#  photo: images/partner.icon.eve-laurie.jpg
-#  urls:
-#    - url: https://www.evelaurie.com/
-#      icon: globe
-#      anchor_text: Website
-#    - url: https://tryst.link/escort/evelaurie
-#      icon: rectangle-ad
-#      anchor_text: Tryst
-#  bio: >-
-#    Fun, suburban, tatooed firecracker with an artistic bent and DIY punk spirit. A playful and sophisticated playmate bringing the spark of chemistry everywhere she goes.
-
 - name: Emberlyn Slade
   tagline: Petite and sweet, with a wicked streak
-  photo: images/partner.icon.emberlyn-slade.webp
+  tags:
+    - Sensual
+    - Conversation
+    - Petite
+  gender: Woman
+  pronouns:
+    - She
+    - Her
+  photos:
+    - url: images/partner.icon.emberlyn-slade.webp
+      alt: Profile photo of Emberlyn Slade
   urls:
     - url: https://emberlynslade.com/
       icon: globe
@@ -101,7 +118,20 @@
 
 - name: Georgia Skye
   tagline: Milk-fed farm girl with big city switch energy
-  photo: images/partner.icon.georgia-skye.jpg
+  tags:
+    - Playful
+    - Tension building
+    - Bisexual
+  gender: Woman
+  pronouns:
+    - She
+    - Her
+  roles:
+    - Dominant
+    - Switch
+  photos:
+    - url: images/partner.icon.georgia-skye.jpg
+      alt: Profile photo of Georgia Skye
   urls:
     - url: https://georgiaskye.com/
       icon: globe
@@ -112,60 +142,23 @@
   bio: >-
     It's always Scorpio season with Georgia, a hairy bisexual goddess who has dominant tendencies that don't discriminate, an urban Ivy League education, and a playful, caring attitude. The best way to end a stressful week? Inviting her to join us in building some extra tension for your carnal desires before we unleash them together!
 
-#- name: Velma Palmer
-#  tagline: Patient top and giggly bottom
-#  photo: images/partner.icon.velma-palmer.jpg
-#  images:
-#    - url: images/resized/partner.duo.velma-palmer.cocktails.jpg
-#      alt: >-
-#        Violet (left) and Velma (right) enjoy cocktails together.
-#    - url: images/resized/partner.duo.velma-palmer.filmstrip.jpg
-#      alt: >-
-#        A film strip printed from a photo booth showing Violet
-#        and Velma kissing and snuggling together.
-#  urls:
-#    - url: https://tryst.link/escort/ts-velma
-#      icon: rectangle-ad
-#      anchor_text: Tryst
-#  bio: >-
-#    Versatile and frolicsome, Velma is a warm and sweet massage enthusiast who likes road trips and a sprinkle of spontaneity. Pairing her with Violet is the perfect way to add a bit of double trouble to your venture!
-
-#- name: Mylo Ryn
-#  tagline: Dominant trans masc twink
-#  photo: images/partner.icon.mylo-ryn.jpg
-#  images:
-#    - url: images/resized/partner.duo.mylo-ryn.jpg
-#      alt: >-
-#        Mylo Ryn kisses Violet Rollergirl as she is tied in a tight
-#        spread eagle seated on the floor in front of floor-to-cieling
-#        windows in a high rise overlooking Honolulu's downtown district.
-#    - url: images/resized/partner.duo.mylo-ryn.diaphragm-constrictor.jpg
-#      alt: >-
-#        Mylo Ryn ties Violet Rollergirl in a quick chest harness
-#        with diaphragm constrictor line and a double-column ankle
-#        tie as they smile to themselves. Violet is in her panties
-#        with her skirt strewn about the floor nearby.
-#  urls:
-#    - url: https://mylo-ryn.com/
-#      icon: globe
-#      anchor_text: Website
-#  bio: >-
-#    Silly and sassy rollerblading adventurer. Tattooed and travel-sized companion. Sexually verse. Always dominant. As seen in porn tying and locking up cute subby trans girls.
-
-#- name: Zip Ora
-#  tagline: Uniquely androgynous queer switch
-#  photo: images/partner.icon.zip-ora.jpg
-#  urls:
-#    - url: https://campsite.bio/bonusholebeau
-#  bio: >-
-#    Philadelphia's own "bonus hole beau" is a COVID-conscious pervert of deliciously discreet proclivities ready to give you that got-laid-on-the-first-date feeling.
-
-#- name: Big Bear
-#  tagline: Top bear daddy giant
-#  photo: images/partner.icon.big-bear.jpg
-#  urls:
-#    - url: https://campsite.bio/bigbear4cuddles
-#      icon: globe
-#      anchor_text: Website
-#  bio: >-
-#    Big, handsome Dom who loves to share my kinky fun and action with you. Kinky, flirty, affectionate, bi (top), giant of a man.
+- name: Master Apex
+  tagline: Devious Pro-Dominant of NYC
+  tags:
+    - Fetish
+    - Kink
+    - Pro-dom
+  roles:
+    - Dominant
+  photos:
+    - url: images/partner.icon.apex.jpg
+      alt: Profile photo of Master Apex
+  urls:
+    - url: https://callmeapex.com/
+      icon: globe
+      anchor_text: Website
+    - url: https://tryst.link/bdsm/masterapex
+      icon: rectangle-ad
+      anchor_text: Tryst
+  bio: >-
+    Playfully controlling and seductively sadistic, Master Apex is that rare BDSM dominant who is at once devious and mischevious yet empathic and caring. Apex draws out your darkest desires, and is unmatched at turning Hell into Heaven&mdash;and back again.

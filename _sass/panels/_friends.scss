@@ -10,3 +10,96 @@
 		clear: left;
 	}
 }
+
+/* Styles for the partner directory (#friends). Scoped to #friends; relies on the
+   site's main.css and the ZECsy overlay tokens, with fallbacks if they are absent. */
+/* Every color comes from the site's own tokens (main.css + ZECsy overlay), with
+   the original teal/dark values as fallbacks, so light, dark and the default
+   theme all work without edits. */
+#friends {
+  --pd-accent: var(--accent, #34a58e);
+  --pd-gold: var(--gold, #34a58e);
+  --pd-on-accent: var(--on-accent, #fff);
+  --pd-text: var(--text, #e6e6e6);
+  --pd-dim: var(--text-dim, #a9abb0);
+  --pd-border: var(--border, #36383c);
+  --pd-card: var(--bg-card-hover, #34363b);
+  --pd-shadow: var(--shadow, transparent);
+  --pd-pad-top: 4em;               /* must match .panel-page's top padding in main.css */
+  --pd-ratio: 4 / 5;               /* photo shape; try 1 / 1 for square avatars */
+}
+
+@media screen and (max-width: 1280px) { #friends { --pd-pad-top: 3em; } }
+@media screen and (max-width: 736px)  { #friends { --pd-pad-top: 2.5em; } }
+
+/* ---------- Filter bar ---------- */
+#friends .pd-bar { position: sticky; top: calc(-1 * var(--pd-pad-top));   /* sticky is measured inside the panel's padding, so cancel it */ z-index: 5; margin: 1.5em 0; padding: .6em 1.25em;
+  background: rgba(var(--bg-card-rgb, 52, 54, 59), .92); backdrop-filter: blur(8px);
+  border: 1px solid var(--pd-border); border-radius: 10px; box-shadow: 0 2px 12px var(--pd-shadow); }
+#friends #pd-groups { display: flex; flex-wrap: wrap; gap: .25em 2.5em; }
+#friends .pd-bar fieldset { display: flex; flex-wrap: wrap; gap: .4em; margin: 0 0 .75em; }
+#friends .pd-bar legend { display: block; float: none; margin: 0 0 .35em; width: 100%;
+  font-family: "Fredoka", sans-serif; font-size: .8em; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--headline-violet, var(--pd-dim)); }
+#friends .pd-chip { position: relative; display: inline-block; margin: 0; font-size: .85em; cursor: pointer; }
+#friends .pd-chip input { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; margin: 0; float: none; opacity: 0; cursor: pointer; }
+#friends .pd-chip span { display: inline-block; padding: .15em .9em; border-radius: 25px; color: var(--pd-text);
+  box-shadow: inset 0 0 0 2px var(--pd-border); transition: background-color .2s ease-in-out, box-shadow .2s ease-in-out; }
+#friends .pd-chip:hover span { box-shadow: inset 0 0 0 2px var(--pd-gold); }
+#friends .pd-chip input:checked + span { background: var(--pd-accent); box-shadow: inset 0 0 0 2px var(--pd-accent); color: var(--pd-on-accent); }
+#friends .pd-chip input:focus-visible + span { outline: 2px solid var(--pd-gold); outline-offset: 3px; }
+#friends .pd-status { display: flex; justify-content: space-between; align-items: center; gap: 1em; font-size: .85em; color: var(--pd-dim); }
+#friends .pd-status .button { height: 2.4em; line-height: 2.4em; padding: 0 1.5em; font-size: .7em; border-radius: 25px; }
+
+#friends #pd-body { margin-top: .9em; max-height: 40vh; overflow-y: auto; }   /* never taller than 40% of the screen */
+#friends .pd-status #pd-count { margin-right: auto; }
+#friends #pd-toggle { padding: 0 1.25em; }
+#friends #pd-badge:not(:empty) { margin-left: .4em; padding: 0 .6em; border-radius: 25px; background: var(--pd-accent); color: var(--pd-on-accent); }
+#friends #pd-chevron { margin-left: .4em; }
+
+/* ---------- Partner cards (same surface as the site's .offer cards) ---------- */
+#friends .pd-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 1.5em; align-items: stretch; }   /* cards fill the full height of their row */
+#friends .partner { display: flex; flex-direction: column; margin: 0; overflow: hidden; background: var(--pd-card); color: var(--pd-text);
+  border: 1px solid var(--pd-border); border-radius: 10px; box-shadow: 0 2px 12px var(--pd-shadow); }
+#friends .partner[hidden] { display: none; }
+#friends .partner:target { padding: 0; }   /* keep the site's gold deep-link glow, drop its side padding */
+#friends .partner > header, #friends .partner > .pd-tags, #friends .partner > .pd-facts,
+#friends .partner > .p-note, #friends .partner > .button-container { margin: 0; padding: 1em 1.25em 0; }
+#friends .partner > .pd-tags { padding-top: .75em; }
+#friends .partner > .pd-facts { margin: .9em 1.25em 0; padding: .9em 0 0; border-top: 1px solid var(--pd-border); }
+#friends .partner > .p-note { font-size: .9em; }
+#friends .partner > .button-container { margin-top: auto; padding-top: 1em; padding-bottom: 1.25em; }   /* buttons line up along the card bottom */
+#friends .pd-carousel { flex: none; }
+#friends .partner h3, #friends .partner h4 { display: block; margin: 0; }
+#friends .partner h4 { margin-top: .2em; font-size: .8em; letter-spacing: .04em; text-transform: none; }
+#friends .partner header h3 + h4::before { content: none; display: none; }
+
+/* ---------- Carousel (beats the site's float/20%/round .p-photo and green-glow img rules) ---------- */
+#friends .pd-carousel { position: relative; background: var(--bg-deep, #1f2224); }
+#friends .pd-carousel .pd-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; aspect-ratio: var(--pd-ratio); }
+#friends .pd-carousel .pd-track::-webkit-scrollbar { display: none; }
+#friends .pd-carousel .pd-track:focus-visible { outline: 2px solid var(--pd-gold); outline-offset: -3px; }
+#friends .pd-carousel .pd-track figure { flex: 0 0 100%; margin: 0; scroll-snap-align: center; }
+#friends .pd-carousel .pd-track img { display: block; float: none; width: 100%; height: 100%; margin: 0; border-radius: 0; object-fit: cover; }
+#friends .pd-carousel .pd-track img:hover { box-shadow: none; }
+#friends .pd-nav { position: absolute; top: 50%; transform: translateY(-50%); display: flex; align-items: center; justify-content: center;
+  width: 2.5em; height: 2.5em; padding: 0; line-height: 1; font-size: .9em; border-radius: 50%;
+  background: rgba(0,0,0,.55); box-shadow: none; color: #fff !important; }
+#friends .pd-nav:hover { background: var(--pd-gold); box-shadow: none; color: var(--on-gold, #111) !important; }
+#friends .pd-prev { left: .6em; } #friends .pd-next { right: .6em; }
+#friends .pd-dots { position: absolute; left: 0; right: 0; bottom: .7em; display: flex; justify-content: center; gap: .55em; }
+#friends .pd-dots button { position: relative; width: .7em; height: .7em; padding: 0; line-height: 0; border-radius: 50%;
+  background: rgba(255,255,255,.4); box-shadow: 0 0 0 1px rgba(0,0,0,.35); }
+#friends .pd-dots button::after { content: ""; position: absolute; inset: -.6em; }   /* bigger touch target */
+#friends .pd-dots button:hover { background: #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.35); }
+#friends .pd-dots button[aria-current="true"] { background: var(--pd-gold); }
+
+/* ---------- Tags and facts (tags borrow the .offer-icon accent treatment) ---------- */
+#friends .pd-tags { display: flex; flex-wrap: wrap; gap: .35em; list-style: none; }
+#friends .pd-tags li { margin: 0; padding: .05em .8em; border-radius: 25px; font-size: .75em; color: var(--pd-text);
+  background: rgba(var(--accent-rgb, 52, 165, 142), .15); box-shadow: inset 0 0 0 1px var(--pd-accent); }
+#friends .pd-facts { display: grid; grid-template-columns: max-content 1fr; gap: .2em 1em; font-size: .85em; }
+#friends .pd-facts dt { margin: 0; color: var(--pd-dim); }
+#friends .pd-facts dd { margin: 0; color: var(--pd-text); }
+
+@media (prefers-reduced-motion: no-preference) { #friends .pd-track { scroll-behavior: smooth; } }

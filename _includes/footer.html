@@ -40,3 +40,6 @@ This template is inserted at the bottom of every page.
 {% if page.conditionally_load and page.conditionally_load.rollergirl_booking_form %}
 <script src="{% link assets/js/rollergirl-booking-form.js %}"></script>
 {% endif %}
+{% if page.conditionally_load and page.conditionally_load.rollergirl_duos_js %}
+<script src="{% link assets/js/rollergirl-duos.js %}"></script>
+{% endif %}

@@ -1,0 +1,34 @@
+---
+layout: panel-page
+title: Friends
+conditionally_load:
+  rollergirl_duos_js: true
+---
+
+<div class="inner">
+  <header>
+    <h2 id="duo-partners">Duo Partners</h2>
+    <h3>Plug and Play</h3>
+  </header>
+  <p>Spending quality time together one-on-one is lovely, but I'd be remiss not to introduce you to some of my stunning friends. So if you're looking for even more <em>plug and play</em> fun, I can coordinate threesomes (or moresomes) in a range of configurations with the extraordinary providers I list here. And please <a href="/contact/">let me know</a> if you'd like to see me with a provider who isn't listed. We could develop an expansion pack together&hellip;.</p>
+
+  <!-- Filters are generated from each partner's data-* attributes by the script below. -->
+  <form class="pd-bar" id="pd-filters" aria-label="Filter partners" onsubmit="return false">
+    <div class="pd-status">
+      <button type="button" id="pd-toggle" class="button small" aria-expanded="false" aria-controls="pd-body">
+        <span class="fa-solid fa-sliders" aria-hidden="true"></span> Filters<span id="pd-badge"></span>
+        <span class="fa-solid fa-chevron-down" id="pd-chevron" aria-hidden="true"></span>
+      </button>
+      <span id="pd-count" role="status" aria-live="polite"></span>
+      <button type="reset" id="pd-reset" class="button small"><span class="fa-solid fa-xmark" aria-hidden="true"></span> Clear</button>
+    </div>
+    <div id="pd-body" hidden><div id="pd-groups"></div></div>
+  </form>
+
+  <div class="pd-grid" id="pd-grid">
+    {% for partner in site.data.partners %}
+    {% include partner.html partner=partner %}
+    {% endfor %}
+  </div><!-- #pd-grid -->
+  <p class="pd-empty align-center" id="pd-empty" hidden>No partners match every filter. Remove one to see more.</p>
+</div>

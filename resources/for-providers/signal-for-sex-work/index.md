@@ -309,7 +309,7 @@ My recommendations:
 
 There are a number of situations where you want to ensure that you're talking to the same Signal account someone else is before you actually meet them yourself.
 
-For example, you and a client are setting up a [duo or double date with another provider]({% link friends/index.md %}) who also uses Signal, but only your client has actually met the other provider. Signal Safety Numbers make it possible for you to positively identify the other provider when they message you, and with as much trust as you have for your mutual client.
+For example, you and a client are setting up a [duo or double date with another provider]({% link friends/index.html %}) who also uses Signal, but only your client has actually met the other provider. Signal Safety Numbers make it possible for you to positively identify the other provider when they message you, and with as much trust as you have for your mutual client.
 
 This is a very slick thing you can do with Signal Safety Numbers and it's called a *third-party verification*.
 
