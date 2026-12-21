@@ -43,6 +43,9 @@
     - url: https://ServeMeBit.ch
       icon: globe
       anchor_text: Website
+    - url: https://www.servemebit.ch/duos#:~:text=Violet%20Rollergirl
+      icon: people-arrows
+      anchor_text: Duo page
     - url: https://bsky.app/profile/ashleypaigenyc.bsky.social
       icon: bluesky
       classes:
@@ -112,6 +115,9 @@
     - url: https://biancastone.xyz/
       icon: globe
       anchor_text: Website
+    - url: https://www.biancastone.xyz/duos/violetrollergirl
+      icon: people-arrows
+      anchor_text: Duo page
     - url: https://tryst.link/bdsm/biancastone
       icon: rectangle-ad
       anchor_text: Tryst
@@ -135,6 +141,9 @@
     - url: https://emberlynslade.com/
       icon: globe
       anchor_text: Website
+    - url: https://emberlynslade.com/duo-partners#:~:text=Violet%20Rollergirl
+      icon: people-arrows
+      anchor_text: Duo page
     - url: https://tryst.link/escort/emberlynslade
       icon: rectangle-ad
       anchor_text: Tryst
@@ -146,31 +155,31 @@
   bio: >-
     Petite, quick-witted, and genuinely engaging, Emberlyn loves people who think, who feel, who show up with kindness and an open mind. She is someone whose intellect and warmth is worth getting lost in, and a joy to explore together.
 
-- name: Georgia Skye
-  tagline: Milk-fed farm girl with big city switch energy
-  tags:
-    - Playful
-    - Tension building
-    - Bisexual
-  gender: Woman
-  pronouns:
-    - She
-    - Her
-  roles:
-    - Dominant
-    - Switch
-  photos:
-    - url: images/partner.icon.georgia-skye.jpg
-      alt: Profile photo of Georgia Skye
-  urls:
-    - url: https://georgiaskye.com/
-      icon: globe
-      anchor_text: Website
-    - url: https://tryst.link/escort/georgiaskye
-      icon: rectangle-ad
-      anchor_text: Tryst
-  bio: >-
-    It's always Scorpio season with Georgia, a hairy bisexual goddess who has dominant tendencies that don't discriminate, an urban Ivy League education, and a playful, caring attitude. The best way to end a stressful week? Inviting her to join us in building some extra tension for your carnal desires before we unleash them together!
+#- name: Georgia Skye
+#  tagline: Milk-fed farm girl with big city switch energy
+#  tags:
+#    - Playful
+#    - Tension building
+#    - Bisexual
+#  gender: Woman
+#  pronouns:
+#    - She
+#    - Her
+#  roles:
+#    - Dominant
+#    - Switch
+#  photos:
+#    - url: images/partner.icon.georgia-skye.jpg
+#      alt: Profile photo of Georgia Skye
+#  urls:
+#    - url: https://georgiaskye.com/
+#      icon: globe
+#      anchor_text: Website
+#    - url: https://tryst.link/escort/georgiaskye
+#      icon: rectangle-ad
+#      anchor_text: Tryst
+#  bio: >-
+#    It's always Scorpio season with Georgia, a hairy bisexual goddess who has dominant tendencies that don't discriminate, an urban Ivy League education, and a playful, caring attitude. The best way to end a stressful week? Inviting her to join us in building some extra tension for your carnal desires before we unleash them together!
 
 - name: Master Apex
   tagline: Devious Pro-Dominant of NYC
@@ -187,6 +196,9 @@
     - url: https://callmeapex.com/
       icon: globe
       anchor_text: Website
+    - url: https://www.callmeapex.com/duos#:~:text=Meet%20Violet%20%22Vi%22%20Rollergirl
+      icon: people-arrows
+      anchor_text: Duo page
     - url: https://tryst.link/bdsm/masterapex
       icon: rectangle-ad
       anchor_text: Tryst
