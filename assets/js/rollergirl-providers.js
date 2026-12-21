@@ -1,14 +1,27 @@
-/* Partner directory behavior: photo carousels and collapsible, hierarchical filters.
-   Reads the data-* attributes on each .partner card. Load with `defer`. */
+/* Provider directory behavior: photo carousels and collapsible, hierarchical filters.
+   Reads the data-* attributes on each .provider card. Load with `defer`. */
 (function () {
-  var root = document.getElementById('friends');
-  var cards = [].slice.call(root.querySelectorAll('.partner'));
-  var vals = function (c, k) { return (c.dataset[k] || '').split(',').map(function (v) { return v.trim(); }).filter(Boolean); };
+  var root = document.getElementById('provider-directory');
+  var cards = [].slice.call(root.querySelectorAll('.provider'));
+  /* Most attributes hold a comma-separated list. These hold one value that
+     itself contains commas (e.g. "Philadelphia, PA, USA"), so are never split. */
+  var wholeValue = { homeCity: true };
+  var vals = function (c, k) {
+    var raw = (c.dataset[k] || '').trim();
+    if (wholeValue[k]) return raw ? [raw] : [];
+    return raw.split(',').map(function (v) { return v.trim(); }).filter(Boolean);
+  };
 
   /* Filter hierarchy: a specific value also counts as its broader parent.
      Filtering "Woman" therefore includes "Trans woman", while filtering
      "Trans woman" excludes cis women. Add more pairs here as needed. */
-  var implies = { gender: { 'Trans woman': 'Woman', 'Trans man': 'Man' } };
+  var implies = {
+    gender: {
+      'Trans woman': 'Woman',
+      'Trans man': 'Man',
+      'Trans non-binary': 'Non-binary'
+    }
+  };
   var matchVals = function (c, k) {
     var v = vals(c, k), map = implies[k];
     if (!map) return v;
@@ -19,6 +32,7 @@
   /* ---------- Carousels ---------- */
   cards.forEach(function (c) {
     var wrap = c.querySelector('.pd-carousel'), track = c.querySelector('.pd-track');
+    if (!track) return;   // No track, no images.
     var slides = track.children, n = slides.length;
     if (n < 2) return;
     var mk = function (cls, label, txt) { var b = document.createElement('button'); b.type = 'button'; b.className = cls; b.setAttribute('aria-label', label); if (txt) b.innerHTML = txt; return b; };
@@ -42,7 +56,15 @@
   });
 
   /* ---------- Filters (OR within a group, AND across groups) ---------- */
-  var groups = [['gender', 'Gender'], ['role', 'Role'], ['style', 'Style']];
+  /* [dataset key (data-home-city -> homeCity), legend label] */
+  var groups = [
+    ['gender', 'Gender'],
+    ['role', 'Role'],
+    ['style', 'Style'],
+    ['homeCity', 'Home city'],
+    ['depositMethods', 'Deposit methods'],
+    ['paymentMethods', 'Payment methods']
+  ];
   var box = document.getElementById('pd-groups'), form = document.getElementById('pd-filters');
   groups.forEach(function (g) {
     var seen = {};
@@ -71,7 +93,7 @@
     });
     var active = form.querySelectorAll('input:checked').length;
     badge.textContent = active ? ' (' + active + ')' : '';
-    count.textContent = 'Showing ' + shown + ' of ' + cards.length + ' partners';
+    count.textContent = 'Showing ' + shown + ' of ' + cards.length + ' providers';
     empty.hidden = shown > 0;
   }
   /* Collapsible filter panel: closed by default so it never covers the page. */

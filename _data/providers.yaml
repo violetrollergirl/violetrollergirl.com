@@ -1,347 +1,528 @@
-# A basic list of known providers, for now.
+# Provider listing for both my duos and the Zcash Companion Directory.
 ---
 - name: Violet Rollergirl
-  url: https://VioletRollergirl.com
-  photo: images/rollergirl-on-knees-in-skates.webp
+  tagline: Submissive power princess, sinfully skilled at skincraft
+  urls:
+    - url: https://VioletRollergirl.com
+      icon: globe
+      anchor_text: Website
+  photos:
+    - url: images/rollergirl-on-knees-in-skates.webp
   home_city: New York, NY, USA
-  gender:
-    presentation: woman
-    trans: true
+  gender: Trans woman
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://VioletRollergirl.com/links/zcash
       proof_img:
-    cash:
-      accepted: false
   payment_methods:
     ZEC:
-      accepted: true
     cash:
-      accepted: true
+
+- name: Anika Mars
+  duo_partner: true
+  tagline: Expansively deviant, svelte domina of the redder star
+  tags:
+    - Fetish
+    - Kink
+    - Disability-aware
+    - Trauma-informed
+  gender: Woman
+  pronouns:
+    - She
+    - Her
+  roles:
+    - Dominant
+  home_city: New York, NY, USA
+  photos:
+    - url: images/partner.icon.anika-mars.jpg
+      alt: Profile photo of Anika Mars
+    - url: https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=799,fit=crop/9SParNhudTcsp29r/img_6476-sEtlqz3X0AKdBvOU.jpeg
+  urls:
+    - url: https://AnikaMars.com/
+      icon: globe
+      anchor_text: Website
+    - url: https://tryst.link/bdsm/strangeangel
+      icon: rectangle-ad
+      anchor_text: Tryst
+  bio: >-
+    Few match Anika's feral, infectiously freaky energy, which makes her a stellar part of fetish threesomes! She brings a disability and trauma-informed perspective to kinky play and delights in sweetly or sadistically pushing you to expand your horizons. Together with Violet, the two specialize in showing you how acts generally associated with one side of the power spectrum can also be the other&hellip;.
+- name: Ashley Paige
+  duo_partner: true
+  tagline: Fierce daddy dominatrix
+  tags:
+    - Fetish
+    - Kink
+    - Endurance play
+    - Psychological play
+  roles:
+    - Dominant
+  home_city: New York, NY, USA
+  photos:
+    - url: images/partner.icon.ashley-paige.jpg
+      alt: Profile photo of Ashley Paige
+    - url: https://images.squarespace-cdn.com/content/v1/60245e91254ea15c2e2b0900/1613111451209-SITBK6SYQS5JUFKM1W92/_A0A7217.jpg
+  urls:
+    - url: https://ServeMeBit.ch
+      icon: globe
+      anchor_text: Website
+    - url: https://www.servemebit.ch/duos#:~:text=Violet%20Rollergirl
+      icon: people-arrows
+      anchor_text: Duo page
+    - url: https://bsky.app/profile/ashleypaigenyc.bsky.social
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
+  bio: >-
+    Simultaneously adoring and sadistic to the core, Ashley Paige is both guardian and succubus, and an ideal addition to a date for braver souls. She enjoys physically taxing play dates intended to test your&mdash;my? our??&mdash;endurance, as well as exploit deeply psychological torments that lead to cathartic release.
+
 - name: Aiko Chimera
-  url: https://AikoChimera.com
-  photo:
+  urls:
+    - url: https://AikoChimera.com
+      icon: globe
+      anchor_text: Website
   home_city: Chicago, IL, USA
-  gender:
-    presentation: woman
-    trans: false
+  gender: Woman
+  photos:
+    - url: https://images.squarespace-cdn.com/content/v1/68cbdf9d42372b3109abfe1b/1758191523042-K132O01YMEC7PMH2UX3V/Chimera12891+500kb.jpg
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://aikochimera.com/rates
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/aikochimera.com.png
 - name: Alex Harlowe
-  url: https://linktr.ee/alexharlowe
-  photo:
+  urls:
+    - url: https://linktr.ee/alexharlowe
+      icon: globe
+      anchor_text: Website
   home_city: Seattle, WA, USA
-  gender:
-    presentation: woman
-    trans: false
+  gender: Woman
+  photos:
+    - url: https://cdn.bsky.app/img/avatar/plain/did:plc:pypjcobquw4drbqxy7dfsyc5/bafkreih5dvo4x3ba2lunsz4co4yx6rbuo2pteh6vtc23rasd4lal4qqlua
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://tryst.link/escort/alexsurfergirl#policies
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.alexsurfergirl.png
 - name: Ava Lovelace
-  url: https://bsky.app/profile/Comelydelights.bsky.social
-  photo:
+  urls:
+    - url: https://bsky.app/profile/Comelydelights.bsky.social
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: bluesky
   home_city: New York, NY, USA
-  gender:
-    presentation: woman
-    trans: false
+  gender: Woman
+  photos:
+    - url: https://media-v2.tryst.a4cdn.org/profiles/ca96aace-363e-4b4c-8048-3ec68ab52233/photos/70e999e3-c547-41bb-8aab-ae2b05da7dc9/large.avif
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://tryst.link/escort/comelydelights#policies
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.comelydelights.png
 - name: Avery Angel
-  url: https://AWayWithAvery.com
-  photo: images/partner.icon.avery-angel.webp
+  duo_partner: true
+  tagline: A flirty and fun angelic trans sweetheart
   home_city: Philadelphia, PA, USA
-  gender:
-    presentation: woman
-    trans: true
+  tags:
+    - Sensual
+    - Playful
+    - Snuggles
+  gender: Trans woman
+  pronouns:
+    - She
+    - Her
+  roles:
+    - Switch
+  photos:
+    - url: https://awaywithavery.com/images/avatar.jpg
+      alt: Profile photo of Avery Angel
+    - url: images/partners/avery.1.jpg
+    - url: images/partners/avery.2.jpg
+    - url: images/partner.icon.avery-angel.webp
+    - url: images/resized/partner.duo.avery-angel.wine-glass.jpg
+      alt: Avery (right) and Violet (left) grin at the camera while in their dungeon as Vi sips a red beverage from a stemmed wine glass. (It's probably wine.)
+    - url: images/gallery-originals/Avery-and-Violet-sitting-together.jpg
+      alt: Avery (left) and Violet (right) sit on the grass as Violet is on the phone giving Avery's selfie the victory (V) sign.
+  urls:
+    - url: https://awaywithavery.com/
+      icon: globe
+      anchor_text: Website
+    - url: https://tryst.link/escort/averyangel
+      icon: rectangle-ad
+      anchor_text: Tryst
+    - url: https://bsky.app/profile/awaywithavery.com
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
+  bio: >-
+    At 6'0" (without heels!), you'll look up into Avery's eyes to see an angel with a dash of devil&mdash;and something extra down below! Switchy, sexy, and spunky, she enjoys the sweetness of snuggles and the rawness of naughtiness. Either way, she adds the perfect spice to make things feel extra nice!
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://tryst.link/escort/averyangel
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.averyangel.png
   payment_methods:
     ZEC:
-      accepted: true
     cash:
-      accepted: true
 - name: Bianca Deluca
-  url: https://bsky.app/profile/biancadeluca.bsky.social
-  photo:
-  gender:
-    presentation: woman
-    trans: false
+  urls:
+    - url: https://bsky.app/profile/biancadeluca.bsky.social
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
+  gender: Woman
+  photos:
+    - url: https://cdn.bsky.app/img/avatar/plain/did:plc:6b2dq3nmahe3y4yxyjhqxyxz/bafkreiak5ykyguvhgmb2ebpekw5s43r3wq65fsbfnfzqerk37nlhp4363i
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://tryst.link/escort/biancadeluca#policies
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.biancadeluca.png
 - name: Bianca Stone
-  url: https://BiancaStone.xyz
-  photo:
+  duo_partner: true
+  tagline: Princess of Pleasure
+  tags:
+    - Fetish
+    - Kink
+    - Role play
+    - Bisexual
+    - Playful
+  gender: Woman
+  pronouns:
+    - She
+    - Her
+  roles:
+    - Dominant
   home_city: New York, NY, USA
-  gender:
-    presentation: woman
-    trans: false
+  photos:
+    - url: images/partner.icon.bianca-stone.jpeg
+    - url: https://images.squarespace-cdn.com/content/v1/69b94e4e5dce9557a5e6905d/45ed0eb1-45b6-46ca-a69c-589a30565af4/DSCF1453.jpg
+    - url: https://images.squarespace-cdn.com/content/v1/69b94e4e5dce9557a5e6905d/d6cc6754-8d56-45c5-ab4e-da2cbc1687dc/DSCF2265.jpg
+    - url: https://images.squarespace-cdn.com/content/v1/69b94e4e5dce9557a5e6905d/13dea606-d4dc-4790-a945-3fa05c860dd2/DSCF9594+copy.jpeg
+    - url: https://images.squarespace-cdn.com/content/v1/69b94e4e5dce9557a5e6905d/c46001df-36c9-4c55-97ee-596d440bcce2/DSCF1064.jpg
+  urls:
+    - url: https://biancastone.xyz/
+      icon: globe
+      anchor_text: Website
+    - url: https://www.biancastone.xyz/duos/violetrollergirl
+      icon: people-arrows
+      anchor_text: Duo page
+    - url: https://tryst.link/bdsm/biancastone
+      icon: rectangle-ad
+      anchor_text: Tryst
+  bio: >-
+    A longtime fetish performer with a gift for drawing out desires you may have never have said aloud, Bianca and Violet will invite you into a three-way experience of your dreams. Watch Bianca in charge, explore taking command of Violet at her side, or surrender to her control yourself as she reads the room and shapes the dynamic around the three of us. Bring a drink to share plus your curiosity, and we'll leave you feeling seen, satisfied, and lighter than when you arrived.
   deposit_methods:
     ZEC:
-      accepted: true
-      proof_url: https://BiancaStone.xyz/info
+      proof_url: https://BiancaStone.xyz/crypto
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/biancastone.xyz.png
 - name: Christina Blair
-  url: https://MeetChristinaBlair.com
-  photo:
-  gender:
-    presentation: woman
-    trans: false
+  urls:
+    - url: https://MeetChristinaBlair.com
+      icon: globe
+      anchor_text: Website
+  gender: Woman
+  photos:
+    - url: https://images.squarespace-cdn.com/content/v1/65463d5439dde777e74e5319/473a224f-f9fd-4134-ac50-b35e4afd4329/Facetune_01-07-2025-14-15-08.jpg
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://MeetChristinaBlair.com/faq
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/meetchristinablair.com.png
 - name: Creator X
-  url: https://bsky.app/profile/xcreatorx.bsky.social
-  photo:
+  urls:
+    - url: https://tryst.link/bdsm/creatorx
+      icon: rectangle-ad
+      anchor_text: Tryst
+    - url: https://bsky.app/profile/xcreatorx.bsky.social
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
   home_city: New York, NY, USA
-  gender:
-    presentation: woman
-    trans: false
+  gender: Woman
+  photos:
+    - url: https://media-v2.tryst.a4cdn.org/profiles/0c8e85cb-caf8-495c-af48-694a3d59f085/photos/88203ac9-514e-45ae-a03e-bc4275ba383e/large.avif
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://tryst.link/bdsm/creatorx#policies
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.bdsm.creatorx.png
 - name: Doll Aki
-  url: https://DollAki.com
-  photo:
+  urls:
+    - url: https://DollAki.com
+      icon: globe
+      anchor_text: Website
   home_city: Vancouver, BC, Canada
-  gender:
-    presentation: woman
-    trans: true
+  gender: Trans woman
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://DollAki.com/booking-1
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/dollaki.com.png
 - name: Elena Marchetti
-  url: https://MeetElenaMarchetti.com
-  photo:
+  tagline: Passionate pasta princess
+  urls:
+    - url: https://MeetElenaMarchetti.com
+      icon: globe
+      anchor_text: Website
+    - url: https://tryst.link/escort/elenamarchetti
+      icon: rectangle-ad
+      anchor_text: Tryst
   home_city: Chicago, IL, USA
-  gender:
-    presentation: woman
-    trans: false
+  gender: Woman
+  photos:
+    - url: https://assets.zyrosite.com/AQEDaEapN8fkM79y/elena--02-blur-m2W8zJVGJZc4Rzyp.jpg
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://meetelenamarchetti.com/how-to-use-cryptocurrency-to-pay-your-escort
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/meetelenemarchetti.com.png
+- name: Emberlyn Slade
+  duo_partner: true
+  tagline: Petite and sweet, with a wicked streak
+  tags:
+    - Sensual
+    - Conversation
+    - Petite
+  gender: Woman
+  pronouns:
+    - She
+    - Her
+  home_city: Minneapolis, MN, USA
+  photos:
+    - url: https://assets.zyrosite.com/YanJnenpzBiXNa28/blur-07012026-08-uhbkm14Vyh3sZlkT.jpeg
+    - url: https://assets.zyrosite.com/YanJnenpzBiXNa28/facetune_07-06-2026-14-59-33-iqxahjaLtH9cZPgN.jpg
+    - url: images/partner.icon.emberlyn-slade.webp
+      alt: Profile photo of Emberlyn Slade
+    - url: https://assets.zyrosite.com/YanJnenpzBiXNa28/blur-29032026-055-7vZ856bLUheGqgHt.jpg
+    - url: https://assets.zyrosite.com/YanJnenpzBiXNa28/facetune_29-03-2026-22-00-22-LcIAdid05hm5T9f1.jpg
+  urls:
+    - url: https://emberlynslade.com/
+      icon: globe
+      anchor_text: Website
+    - url: https://emberlynslade.com/duo-partners#:~:text=Violet%20Rollergirl
+      icon: people-arrows
+      anchor_text: Duo page
+    - url: https://tryst.link/escort/emberlynslade
+      icon: rectangle-ad
+      anchor_text: Tryst
+    - url: https://bsky.app/profile/emberlynslade.com
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
+  bio: >-
+    Petite, quick-witted, and genuinely engaging, Emberlyn loves people who think, who feel, who show up with kindness and an open mind. She is someone whose intellect and warmth is worth getting lost in, and a joy to explore together.
 - name: Eve Vel
-  url: https://EveVel.love
-  photo:
+  urls:
+    - url: https://EveVel.love
+      icon: globe
+      anchor_text: Website
   home_city: Boston, MA, USA
-  gender:
-    presentation: woman
-    trans: false
+  gender: Woman
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://tryst.link/escort/evevel#policies
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.evevel.png
 - name: Evie NYC
-  url: https://MeetEvieNYC.com
-  photo:
+  urls:
+    - url: https://MeetEvieNYC.com
+      icon: globe
+      anchor_text: Website
   home_city: New York, NY, USA
-  gender:
-    presentation: woman
-    trans: false
+  gender: Woman
+  photos:
+    - url: https://images.squarespace-cdn.com/content/v1/676b4d50b5ce213ae7f4a1b1/14e0ce48-3cf9-4ada-a2bd-a53d88c98ba9/e2.jpeg
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://MeetEvieNYC.com/faq
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/meetevienyc.com.png
 - name: Heather Rioux
-  url: https://HeatherRioux.bz
-  photo:
+  urls:
+    - url: https://HeatherRioux.bz
+      icon: globe
+      anchor_text: Website
   home_city: Portland, OR, USA
-  gender:
-    presentation: woman
-    trans: false
+  gender: Woman
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://HeatherRioux.bz/#gratuity
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/heatherrioux.bz.png
 - name: Imogen
-  url: https://OnlyImogen.com
-  photo:
+  urls:
+    - url: https://OnlyImogen.com
+      icon: globe
+      anchor_text: Website
   home_city: New York, NY, USA
-  gender:
-    presentation: woman
-    trans: false
+  gender: Woman
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://tryst.link/escort/imogen#policies
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.imogen.png
 - name: Jade Skye
-  url: https://Hi-Jade-Skye.com
-  photo:
-  gender:
-    presentation: woman
-    trans: false
+  urls:
+    - url: https://Hi-Jade-Skye.com
+      icon: globe
+      anchor_text: Website
+  gender: Woman
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://tryst.link/escort/jade-skye#policies
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.jade-skye.png
 - name: Juliet Jae
-  url: https://JulietJae.ch
-  photo:
+  urls:
+    - url: https://JulietJae.ch
+      icon: globe
+      anchor_text: Website
   home_city: New York, NY, USA
-  gender:
-    presentation: woman
-    trans: false
+  gender: Woman
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://JulietJae.ch/inquire/
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/julietjae.ch.png
   payment_methods:
     cash:
-      accepted: true
     ZEC:
-      accepted: false
 - name: Lauren Love
-  url: https://tryst.link/escort/laurennyc
+  urls:
+    - url: https://tryst.link/escort/laurennyc
+      icon: rectangle-ad
+      anchor_text: Tryst
   home_city: New York, NY, USA
-  gender:
-    presentation: woman
-    trans: false
+  gender: Woman
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://tryst.link/escort/laurennyc#policies
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.laurennyc.png
 - name: Lilac
-  url: https://tryst.link/escort/lilachoney
+  urls:
+    - url: https://tryst.link/escort/lilachoney
+      icon: rectangle-ad
+      anchor_text: Tryst
   home_city: New York, NY, USA
-  gender:
-    presentation: non-binary
-    trans: true
+  gender: Trans non-binary
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://tryst.link/escort/lilachoney#policies
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.lilachoney.png
 - name: Leo Mars
-  url: https://MxLeoMars.com
-  photo:
+  urls:
+    - url: https://MxLeoMars.com
+      icon: globe
+      anchor_text: Website
   home_city: Portland, OR, USA
-  gender:
-    presentation: man
-    trans: false
+  gender: Man
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://mxleomars.com/prices#payment
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/mxleomars.com.png
 - name: Lozenge
-  url: https://DateLozenge.com
+  urls:
+    - url: https://DateLozenge.com
+      icon: globe
+      anchor_text: Website
   home_city: San Francisco, CA, USA
-  gender:
-    presentation: woman
-    trans: false
+  gender: Woman
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://DateLozenge.com/etiquette
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/datelozenge.com.png
 - name: Maddy Foxglove
-  url: https://campsite.bio/maddyfoxglove
+  urls:
+    - url: https://campsite.bio/maddyfoxglove
+      icon: globe
+      anchor_text: Website
   home_city: San Francisco, CA, USA
-  gender:
-    presentation: woman
-    trans: true
+  gender: Trans woman
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://tryst.link/escort/maddy-foxglove
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.maddy-foxglove.png
+- name: Master Apex
+  duo_partner: true
+  tagline: Devious Pro-Dominant of NYC
+  tags:
+    - Fetish
+    - Kink
+    - Pro-dom
+  roles:
+    - Dominant
+  home_city: New York, NY, USA
+  photos:
+    - url: images/partner.icon.apex.jpg
+      alt: Profile photo of Master Apex
+    - url: https://images.squarespace-cdn.com/content/v1/67d1e106f90e0f12dc2878f2/e6d61a93-fa31-4c59-a475-54f4ffb7ad13/PixelVixenImaging_Apex_110924_MG_1665+copy.jpg
+    - url: https://images.squarespace-cdn.com/content/v1/67d1e106f90e0f12dc2878f2/0999d5fe-9cef-4194-9615-71d4656fe05d/PixelVixenImaging_Apex_062324_MG_8691+copy.jpg
+  urls:
+    - url: https://callmeapex.com/
+      icon: globe
+      anchor_text: Website
+    - url: https://www.callmeapex.com/duos#:~:text=Meet%20Violet%20%22Vi%22%20Rollergirl
+      icon: people-arrows
+      anchor_text: Duo page
+    - url: https://tryst.link/bdsm/masterapex
+      icon: rectangle-ad
+      anchor_text: Tryst
+  bio: >-
+    Playfully controlling and seductively sadistic, Master Apex is that rare BDSM dominant who is at once devious and mischevious yet empathic and caring. Apex draws out your darkest desires, and is unmatched at turning Hell into Heaven&mdash;and back again.
 - name: Mystie Bliss
-  url: https://tryst.link/escort/mystie-bliss
+  urls:
+    - url: https://tryst.link/escort/mystie-bliss
   home_city: Olympia, WA, USA
-  gender:
-    presentation: woman
-    trans: false
+  gender: Woman
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://tryst.link/escort/mystie-bliss#policies
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.mystie-bliss.png
 - name: Priestess Epiphany
-  url: https://PriestessEpiphany.com
-  photo:
+  urls:
+    - url: https://PriestessEpiphany.com
+      icon: globe
+      anchor_text: Website
   home_city: New York, NY, USA
-  gender:
-    presentation: woman
-    trans: false
+  gender: Woman
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://tryst.link/bdsm/priestessepiphany#contact
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.bdsm.priestessepiphany.png
 - name: Remi Taylor
-  url: https://RemiTaylor.me
-  photo:
+  urls:
+    - url: https://RemiTaylor.me
+      icon: globe
+      anchor_text: Website
   home_city: New York, NY, USA
-  gender:
-    presentation: woman
-    trans: false
+  gender: Woman
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://RemiTaylor.me/contact/
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/remitaylor.me.png
 - name: Sylvia Glade
-  url: https://SylviaGlade.com
-  photo:
+  urls:
+    - url: https://SylviaGlade.com
+      icon: globe
+      anchor_text: Website
   home_city: New York, NY, USA
-  gender:
-    presentation: woman
-    trans: false
+  gender: Woman
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://SylviaGlade.com/rates/
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/sylviaglade.com.png
 - name: Vanessa Rose
-  url: https://VanessaRoseNYC.com
-  photo:
+  urls:
+    - url: https://VanessaRoseNYC.com
+      icon: globe
+      anchor_text: Website
   home_city: New York, NY, USA
-  gender:
-    presentation: woman
-    trans: false
+  gender: Woman
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://VanessaRoseNYC.com
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/vanessarosenyc.com.png
 - name: Winter Leigh
-  url: https://WinterLeigh.net
-  photo:
+  urls:
+    - url: https://WinterLeigh.net
+      icon: globe
+      anchor_text: Website
   home_city: Providence, RI, USA
-  gender:
-    presentation: woman
-    trans: false
+  gender: Woman
+  photos:
+    - url: https://static.wixstatic.com/media/5c2a50_661fb8f20c9b4285827da4d3bbc5d235~mv2.jpg/v1/fill/w_365,h_750,al_c,q_80,enc_avif,quality_auto/5c2a50_661fb8f20c9b4285827da4d3bbc5d235~mv2.jpg
   deposit_methods:
     ZEC:
-      accepted: true
       proof_url: https://tryst.link/escort/winterleighxxx#policies
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.winterleighxxx.png

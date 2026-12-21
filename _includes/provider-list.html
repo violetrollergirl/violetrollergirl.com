@@ -1,0 +1,25 @@
+{% comment %}
+Filterable provider directory listing.
+{% endcomment %}
+
+<div id="provider-directory">
+    <form class="pd-bar" id="pd-filters" aria-label="Filter providers" onsubmit="return false">
+        <div class="pd-status">
+            <button type="button" id="pd-toggle" class="button small" aria-expanded="false" aria-controls="pd-body">
+                <span class="fa-solid fa-sliders" aria-hidden="true"></span> Filters<span id="pd-badge"></span>
+                <span class="fa-solid fa-chevron-down" id="pd-chevron" aria-hidden="true"></span>
+            </button>
+            <span id="pd-count" role="status" aria-live="polite"></span>
+            <button type="reset" id="pd-reset" class="button small"><span class="fa-solid fa-xmark" aria-hidden="true"></span> Clear</button>
+        </div>
+        <div id="pd-body" hidden><div id="pd-groups"></div></div>
+    </form>
+
+    <div class="pd-grid" id="pd-grid">
+        {% for provider in include.providers %}
+        {% include provider.html provider=provider options=include.options %}
+        {% endfor %}
+    </div>
+
+    <p class="pd-empty align-center" id="pd-empty" hidden>No providers match every filter. Remove one to see more.</p>
+</div>

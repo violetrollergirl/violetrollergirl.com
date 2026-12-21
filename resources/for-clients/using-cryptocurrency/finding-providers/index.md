@@ -10,7 +10,9 @@ prev: resources/for-clients/using-cryptocurrency/
 next: resources/for-clients/using-cryptocurrency/paying-your-provider/
 last_modified: Mon Sep 28 13:35:33 EDT 2026
 conditionally_load:
-  datatables: true
+  rollergirl_providers_js: true
+provider_directory_opts:
+  hide_bio: true
 ---
 
 # {{ site.title }}'s guide to finding providers who accept cryptocurrency
@@ -55,56 +57,8 @@ The following is an alphabetized list of providers who advertise the fact that t
 
 The *only* thing being listed here means is that they say they accept Zcash. To find providers I personally work with, see my [friends and duos page]({% link friends/index.html %}).
 
-{% assign providers = site.data.providers | where_exp: "item", "item.deposit_methods.ZEC.accepted == true" | sort: "name" %}
-<table id="table-providers-zec">
-<caption>Providers who accept Zcash (ZEC) deposits</caption>
-<thead>
-    <tr>
-        <th>Name</th>
-        <th>Photo</th>
-        <th>URL</th>
-        <th>Home city</th>
-        <th>Deposit methods</th>
-        <th>Payment methods</th>
-        <th>(Trans?)Gender</th>
-    </tr>
-</thead>
-<tbody>
-{% for provider in providers %}
-    <tr>
-        <td>{{ provider.name }}</td>
-        <td>
-            {% if provider.photo %}
-            <img src="{{ provider.photo | relative_url }}" alt="Photo of {{ provider.name }}" loading="lazy" />
-            {% endif %}
-        </td>
-        <td>
-            <a href="{{ provider.url }}" target="_blank">{{ provider.url | replace: "https://", "" }}</a>
-        </td>
-        <td>
-            {{ provider.home_city }}
-        </td>
-        <td>
-            <ul>
-            {% for method in provider.deposit_methods %}
-            {% include provider-data-cell-item.html method=method %}
-            {% endfor %}
-            </ul>
-        </td>
-        <td>
-            <ul>
-            {% for method in provider.payment_methods %}
-            {% include provider-data-cell-item.html method=method %}
-            {% endfor %}
-            </ul>
-        </td>
-        <td>
-            {% if provider.gender.trans %}trans {% endif %}{{ provider.gender.presentation }}
-        </td>
-    </tr>
-{% endfor %}
-</tbody>
-</table>
+{% assign providers = site.data.providers | where_exp: "item", "item.deposit_methods.ZEC" | sort: "name" %}
+{% include provider-list.html providers=providers options=page.provider_directory_opts %}
 
 Please [message me via Signal]({% link contact/link/signal-other/index.md %}) to inform me of any inaccuracies or to update a listing.
 

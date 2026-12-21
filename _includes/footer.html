@@ -21,13 +21,6 @@ This template is inserted at the bottom of every page.
 <!-- jQuery libraries. -->
 <script src="https://code.jquery.com/jquery-2.2.4.min.js" integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44=" crossorigin="anonymous"></script>
 
-{% comment %}Load network-heavy assets only on the pages that require them.{% endcomment %}
-{% if page.conditionally_load and page.conditionally_load.datatables %}
-<!-- DataTables.net libraries. -->
-<script src="https://cdn.datatables.net/3.0.4/js/dataTables.js"></script>
-<script src="https://cdn.datatables.net/fixedheader/5.0.0/js/dataTables.fixedHeader.min.js"></script>
-{% endif %}
-
 <!-- Theme stuff. -->
 <script src="{% link assets/js/jquery.poptrox.js %}"></script>
 <script src="{% link assets/js/skel.min.js %}"></script>
@@ -40,6 +33,6 @@ This template is inserted at the bottom of every page.
 {% if page.conditionally_load and page.conditionally_load.rollergirl_booking_form %}
 <script src="{% link assets/js/rollergirl-booking-form.js %}"></script>
 {% endif %}
-{% if page.conditionally_load and page.conditionally_load.rollergirl_duos_js %}
-<script src="{% link assets/js/rollergirl-duos.js %}"></script>
+{% if page.conditionally_load and page.conditionally_load.rollergirl_providers_js %}
+<script src="{% link assets/js/rollergirl-providers.js %}"></script>
 {% endif %}

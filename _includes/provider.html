@@ -1,0 +1,80 @@
+{% comment %}
+This template renders a single provider's (Microformat'ed) h-card.
+
+Arguments:
+
+`include.provider` - the provider data, an item from `_data/providers.yaml`
+
+`include.options` - a map of options
+{% endcomment %}
+
+<article
+    id="provider-{{ include.provider.name | slugify }}"
+    class="provider h-card{% if include.provider.duo_partner %} duo-partner{% endif %}"
+    data-gender="{{ include.provider.gender }}"
+    data-role="{{ include.provider.roles | join: ", " }}"
+    data-style="{{ include.provider.tags | join: ", " }}"
+    data-home-city="{{ include.provider.home_city }}"
+    data-deposit-methods="{% for method in include.provider.deposit_methods %}{{ method[0] }}{% unless forloop.last %}, {% endunless %}{% endfor %}"
+    data-payment-methods="{% for method in include.provider.payment_methods %}{{ method[0] }}{% unless forloop.last %}, {% endunless %}{% endfor %}"
+>
+    {% if include.provider.duo_partner %}<span class="fa-solid fa-star pd-duo-icon" aria-hidden="true"></span>{% endif %}
+    <div class="pd-carousel">
+        {% if include.provider.photos %}
+        <div class="pd-track" tabindex="0" role="group" aria-roledescription="carousel" aria-label="Photos of {{ include.provider.name }}">
+            {% for photo in include.provider.photos %}
+            <figure>
+                <img class="p-photo" src="{% if photo.url contains "https://" %}{{ photo.url }}{% else %}{{ photo.url | relative_url }}{% endif %}" alt="{{ photo.alt }}" loading="lazy" />
+            </figure>
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+    <header>
+        <h3>
+            <a href="{{ include.provider.urls[0].url }}" class="p-name u-url" target="_blank">{{ include.provider.name }}</a>
+        </h3>
+        <h4>
+            {{- include.provider.tagline -}}
+        </h4>
+    </header>
+    <ul class="pd-tags">
+        {% for tag in include.provider.tags %}
+        <li>{{ tag }}</li>
+        {% endfor %}
+    </ul>
+    <dl class="pd-facts">
+        {% if include.provider.gender %}<dt>Gender{% if include.provider.pronouns %} &amp; pronouns{% endif %}</dt><dd>{{ include.provider.gender }}{% if include.provider.pronouns %} (&ldquo;{{ include.provider.pronouns | join: "/" }}&rdquo;){% endif %}</dd>{% endif %}
+        {% if include.provider.roles %}<dt>Role</dt><dd>{{ include.provider.roles | join: ", " }}</dd>{% endif %}
+        {% if include.provider.home_city %}<dt>Home city</dt><dd>{{ include.provider.home_city }}</dd>{% endif %}
+        {% if include.provider.deposit_methods %}<dt>Deposit methods</dt>
+        <dd>
+            {% for method in include.provider.deposit_methods %}
+            {% include provider-money-fact.html method=method -%}
+            {%- unless forloop.last %}, {% endunless %}
+            {% endfor %}
+        </dd>{% endif %}
+        {% if include.provider.payment_methods %}<dt>Payment methods</dt>
+        <dd>
+            {%- for method in include.provider.payment_methods -%}
+            {%- include provider-money-fact.html method=method -%}
+            {%- unless forloop.last %}, {% endunless %}
+            {% endfor %}
+        </dd>{% endif %}
+    </dl>
+    {% unless include.options.hide_bio %}
+    <p class="p-note">
+        {{- include.provider.bio -}}
+    </p>
+    {% endunless %}
+    <p class="button-container">
+    {% for url in include.provider.urls %}
+        <a href="{{ url.url }}" class="button"
+            title="{{ include.provider.name }}&rsquo;s {{ url.anchor_text }}"
+            target="_blank"
+        >
+            <span class="fa-solid{% for class in url.classes %} {{ class }}{% endfor %} fa-{{ url.icon | default: "globe" }}"></span> {{ url.anchor_text | default: "Website" }}
+        </a>
+    {% endfor %}
+    </p>
+</article>
