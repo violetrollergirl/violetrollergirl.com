@@ -1,13 +1,47 @@
 # Provider listing for both my duos and the Zcash Companion Directory.
 ---
 - name: Violet Rollergirl
+  duo_partner: true # Lol, it me.
   tagline: Submissive power princess, sinfully skilled at skincraft
+  tags:
+    - Bisexual
+    - Bondage
+    - Bottom
+    - Kinky
+    - Playful
+    - Sapiosexual
+    - Snuggles
+  roles:
+    - submissive
   urls:
     - url: https://VioletRollergirl.com
       icon: globe
       anchor_text: Website
+    - url: https://tryst.link/escort/violetrollergirl
+      icon: rectangle-ad
+      anchor_text: Tryst
+    - url: https://bsky.app/profile/violetrollergirl.com
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
   photos:
     - url: images/rollergirl-on-knees-in-skates.webp
+    - url: images/gallery/fulls/001-easy-breezy-beautiful-country-girl.jpg
+    - url: images/gallery/fulls/010-hot-tub-backshot.jpg
+    - url: images/gallery/fulls/020-red-lingerie-showing-peach.jpg
+    - url: images/gallery/fulls/030-hotel-window.jpg
+    - url: images/gallery/fulls/bathtub-standing-with-stained-glass-windows.jpg
+    - url: images/gallery/fulls/bunny-tie-in-pink-outfit.jpg
+    - url: images/gallery/fulls/handcuffed-to-the-rail.jpg
+    - url: images/gallery/fulls/hello-kitty-panties.jpg
+    - url: images/gallery/fulls/in-blue-mirror-and-black.jpg
+    - url: images/gallery/fulls/kneeling-in-clawfoot-bathtub.jpg
+    - url: images/gallery/fulls/kneeling-on-the-beach-in-bikini.jpg
+    - url: images/gallery/fulls/mansion-villa-at-night.jpg
+    - url: images/gallery/fulls/peaches-n-cream-bra-and-panties.jpg
+    - url: images/gallery/fulls/red-lingerie-lounging-couch.jpg
+    - url: images/gallery/fulls/topless-in-peach-colored-room.jpg
   home_city: New York, NY, USA
   gender: Trans woman
   deposit_methods:
