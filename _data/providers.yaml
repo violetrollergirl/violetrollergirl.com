@@ -7,6 +7,7 @@
     - Bisexual
     - Bondage
     - Bottom
+    - GFE
     - Kinky
     - Playful
     - Sapiosexual
@@ -111,10 +112,21 @@
     Simultaneously adoring and sadistic to the core, Ashley Paige is both guardian and succubus, and an ideal addition to a date for braver souls. She enjoys physically taxing play dates intended to test your&mdash;my? our??&mdash;endurance, as well as exploit deeply psychological torments that lead to cathartic release.
 
 - name: Aiko Chimera
+  tagline: Intimacy coach and platonic GFE companion in Chicago
+  tags:
+    - GFE
+    - Platonic
+    - Intimacy coaching
+    - Relational coaching
   urls:
     - url: https://AikoChimera.com
       icon: globe
       anchor_text: Website
+    - url: https://bsky.app/profile/aikochimera.com
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
   home_city: Chicago, IL, USA
   gender: Woman
   photos:
@@ -124,6 +136,7 @@
       proof_url: https://aikochimera.com/rates
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/aikochimera.com.png
 - name: Alex Harlowe
+  tagline: Surfer angel of the PNW
   urls:
     - url: https://linktr.ee/alexharlowe
       icon: globe
@@ -156,6 +169,7 @@
   tagline: A flirty and fun angelic trans sweetheart
   home_city: Philadelphia, PA, USA
   tags:
+    - GFE
     - Sensual
     - Playful
     - Snuggles
@@ -279,6 +293,10 @@
       proof_url: https://tryst.link/bdsm/creatorx#policies
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.bdsm.creatorx.png
 - name: Doll Aki
+  tags:
+    - GFE
+    - Cyberpunk
+    - Goth
   urls:
     - url: https://DollAki.com
       icon: globe
@@ -291,6 +309,10 @@
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/dollaki.com.png
 - name: Elena Marchetti
   tagline: Passionate pasta princess
+  tags:
+    - GFE
+    - Luxury
+    - Sensual
   urls:
     - url: https://MeetElenaMarchetti.com
       icon: globe
@@ -298,6 +320,11 @@
     - url: https://tryst.link/escort/elenamarchetti
       icon: rectangle-ad
       anchor_text: Tryst
+    - url: https://bsky.app/profile/meetelenamarchetti.com
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
   home_city: Chicago, IL, USA
   gender: Woman
   photos:
@@ -343,10 +370,25 @@
   bio: >-
     Petite, quick-witted, and genuinely engaging, Emberlyn loves people who think, who feel, who show up with kindness and an open mind. She is someone whose intellect and warmth is worth getting lost in, and a joy to explore together.
 - name: Eve Vel
+  tagline: Sensorial Alchemist & Wild Muse
+  tags:
+    - GFE
+    - Kinky
+    - Vanilla-friendly
+    - Disability-aware
+    - Nerdy
   urls:
     - url: https://EveVel.love
       icon: globe
       anchor_text: Website
+    - url: https://tryst.link/escort/evevel
+      icon: rectangle-ad
+      anchor_text: Tryst
+    - url: https://bsky.app/profile/evevel.bsky.social
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
   home_city: Boston, MA, USA
   gender: Woman
   deposit_methods:
@@ -367,10 +409,19 @@
       proof_url: https://MeetEvieNYC.com/faq
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/meetevienyc.com.png
 - name: Heather Rioux
+  tagline: Refreshingly genuine
+  tags:
+    - Couples-friendly
+    - Newbie-friendly
   urls:
     - url: https://HeatherRioux.bz
       icon: globe
       anchor_text: Website
+    - url: https://bsky.app/profile/heather-rioux.bsky.social
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
   home_city: Portland, OR, USA
   gender: Woman
   deposit_methods:
@@ -435,10 +486,26 @@
       proof_url: https://tryst.link/escort/lilachoney#policies
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.lilachoney.png
 - name: Leo Mars
+  tagline: Refined, and a little weird
+  tags:
+    - Dominant companion
+    - Dinner dates
+    - Travel
+    - Regular companion
+  roles:
+    - Dominant
   urls:
     - url: https://MxLeoMars.com
       icon: globe
       anchor_text: Website
+    - url: https://tryst.link/escort/leo-mars
+      icon: rectangle-ad
+      anchor_text: Tryst
+    - url: https://bsky.app/profile/mxleomars.bsky.social
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
   home_city: Portland, OR, USA
   gender: Man
   deposit_methods:
@@ -446,10 +513,19 @@
       proof_url: https://mxleomars.com/prices#payment
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/mxleomars.com.png
 - name: Lozenge
+  tagline: Curvy, clever, and caring
+  tags:
+    - GFE
+    - Girl next door
   urls:
     - url: https://DateLozenge.com
       icon: globe
       anchor_text: Website
+    - url: https://bsky.app/profile/datelozenge.com
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
   home_city: San Francisco, CA, USA
   gender: Woman
   deposit_methods:
