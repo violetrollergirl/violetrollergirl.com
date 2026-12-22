@@ -606,6 +606,9 @@
     - url: https://DateLozenge.com
       icon: globe
       anchor_text: Website
+    - url: https://tryst.link/escort/lozenge
+      icon: rectangle-ad
+      anchor_text: Tryst
     - url: https://bsky.app/profile/datelozenge.com
       icon: bluesky
       classes:
@@ -616,6 +619,10 @@
       alt: Profile photo of Lozenge
   home_city: San Francisco, CA, USA
   gender: Woman
+  pronouns:
+    - She
+    - Her
+    - Hers
   deposit_methods:
     ZEC:
       proof_url: https://DateLozenge.com/etiquette
