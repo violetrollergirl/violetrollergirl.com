@@ -29,15 +29,28 @@
   --pd-ratio: 4 / 5;               /* photo shape; try 1 / 1 for square avatars */
 }
 
-@media screen and (max-width: 1280px) { #provider-directory { --pd-pad-top: 3em; } }
-@media screen and (max-width: 736px)  { #provider-directory { --pd-pad-top: 2.5em; } }
+@include breakpoint(large) {
+  #provider-directory {
+    --pd-pad-top: 3em;
+  }
+}
+@include breakpoint(small) {
+  #provider-directory {
+    --pd-pad-top: 2.5em;
+  }
+}
 
 /* ---------- Filter bar ---------- */
 #provider-directory .pd-bar {
-  position: sticky; top: 0;
+  position: sticky;
   z-index: 5; margin: 1.5em 0; padding: .6em 1.25em;
+  top: 0;
+  @include breakpoint(small) {
+    top: calc(1.2em + 5px + var(--pd-pad-top));
+  }
   background: rgba(var(--bg-card-rgb, 52, 54, 59), .92); backdrop-filter: blur(8px);
-  border: 1px solid var(--pd-border); border-radius: 10px; box-shadow: 0 2px 12px var(--pd-shadow); }
+  border: 1px solid var(--pd-border); border-radius: 10px; box-shadow: 0 2px 12px var(--pd-shadow);
+}
 #friends #provider-directory .pd-bar {
   top: calc(-1 * var(--pd-pad-top)); /* sticky is measured inside the panel's padding, so cancel it */
 }
