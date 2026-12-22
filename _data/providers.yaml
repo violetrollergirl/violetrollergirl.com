@@ -5,7 +5,7 @@
   tagline: Expansively deviant, svelte domina of the redder star
   tags:
     - Fetish
-    - Kink
+    - Kinky
     - Disability-aware
     - Trauma-informed
   gender: Woman
@@ -33,7 +33,7 @@
   tagline: Fierce daddy dominatrix
   tags:
     - Fetish
-    - Kink
+    - Kinky
     - Endurance play
     - Psychological play
   roles:
@@ -63,7 +63,6 @@
     - GFE
     - Platonic
     - Intimacy coaching
-    - Relational coaching
   urls:
     - url: https://AikoChimera.com
       icon: globe
@@ -180,7 +179,7 @@
   tagline: Princess of Pleasure
   tags:
     - Fetish
-    - Kink
+    - Kinky
     - Role play
     - Bisexual
     - Playful
@@ -215,6 +214,8 @@
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/biancastone.xyz.png
 - name: Christina Blair
   tagline: Sharp tongue, sweet disposition
+  tags:
+    - Playful
   urls:
     - url: https://MeetChristinaBlair.com
       icon: globe
@@ -224,6 +225,7 @@
       classes:
         - fa-brands
       anchor_text: Bluesky
+  home_city: New York, NY, USA
   gender: Woman
   photos:
     - url: https://images.squarespace-cdn.com/content/v1/65463d5439dde777e74e5319/473a224f-f9fd-4134-ac50-b35e4afd4329/Facetune_01-07-2025-14-15-08.jpg
@@ -418,7 +420,7 @@
 - name: Imogen
   tagline: Renaissance woman
   tags:
-    - Kink-friendly
+    - Kinky
     - Sensual
     - Travel companion
   urls:
@@ -469,6 +471,10 @@
     cash:
     ZEC:
 - name: Lauren Love
+  tagline: Easeful, genuine connection for the modern romantic
+  tags:
+    - GFE
+    - Romantic
   urls:
     - url: https://laurenlovenyc.com/
       icon: globe
@@ -508,10 +514,8 @@
 - name: Leo Mars
   tagline: Refined, and a little weird
   tags:
-    - Dominant companion
     - Dinner dates
-    - Travel
-    - Regular companion
+    - Travel companion
   roles:
     - Dominant
   urls:
@@ -586,7 +590,7 @@
   tagline: Devious Pro-Dominant of NYC
   tags:
     - Fetish
-    - Kink
+    - Kinky
     - Pro-dom
   roles:
     - Dominant
