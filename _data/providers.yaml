@@ -60,9 +60,10 @@
 - name: Aiko Chimera
   tagline: Intimacy coach and platonic GFE companion in Chicago
   tags:
+    - FBSM
     - GFE
-    - Platonic
     - Intimacy coaching
+    - Platonic
   urls:
     - url: https://AikoChimera.com
       icon: globe
@@ -212,6 +213,63 @@
     ZEC:
       proof_url: https://BiancaStone.xyz/crypto
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/biancastone.xyz.png
+- name: Chiara Novio
+  tagline: An uninhibited oasis
+  tags: []
+  urls:
+    - url: https://ChiaraNovio.com
+      icon: globe
+      anchor_text: Website
+    - url: https://tryst.link/escort/chiaranovio
+      icon: rectangle-ad
+      anchor_text: Tryst
+    - url: https://bsky.app/profile/chiaranovio.bsky.social
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
+  gender: Woman
+  pronouns:
+    - She
+  home_city: Seattle, WA, USA
+  photos:
+    - url: https://chiaranovio.com/wp-content/uploads/2026/06/Lu-9-1408x2048.jpg
+      alt: Profile photo for Chiara Novio
+  deposit_methods:
+    ZEC:
+      proof_url: https://ChiaraNovio.com/meet-me/
+      proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/chiaranovio.com.png
+- name: Chloe Nova
+  tagline: Buy the ticket, take the ride
+  tags:
+    - Couples-friendly
+    - Fetish
+    - Kinky
+  urls:
+    - url: https://ChloeNova.net
+      icon: globe
+      anchor_text: Website
+    - url: https://tryst.link/bdsm/chloe-nova
+      icon: rectangle-ad
+      anchor_text: Tryst
+    - url: https://bsky.app/profile/chloenova.bsky.social
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
+  home_city: New York, NY, USA
+  gender: Woman
+  pronouns:
+    - She
+    - Her
+  role: Dominant
+  photos:
+    - url: https://images.squarespace-cdn.com/content/v1/5c8ed72b65a707de85721495/1734126391378-NICOWQK6Z2EDTDVFLB18/small_412A9088.jpg
+      alt: Profile photo for Chloe Nova.
+  deposit_methods:
+    ZEC:
+      proof_url: https://ChloeNova.net/tributes
+      proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/chloenova.net.png
 - name: Christina Blair
   tagline: Sharp tongue, sweet disposition
   tags:
