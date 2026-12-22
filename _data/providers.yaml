@@ -1,57 +1,43 @@
 # Provider listing for both my duos and the Zcash Companion Directory.
 ---
-- name: Violet Rollergirl
-  duo_partner: true # Lol, it me.
-  tagline: Submissive power princess, sinfully skilled at skincraft
+- name: Aiko Chimera
+  tagline: Intimacy coach and platonic GFE companion in Chicago
   tags:
-    - Bisexual
-    - Bondage
-    - Bottom
     - GFE
-    - Kinky
-    - Playful
-    - Sapiosexual
-    - Snuggles
-  roles:
-    - submissive
+    - Platonic
+    - Intimacy coaching
+    - Relational coaching
   urls:
-    - url: https://VioletRollergirl.com
+    - url: https://AikoChimera.com
       icon: globe
       anchor_text: Website
-    - url: https://tryst.link/escort/violetrollergirl
-      icon: rectangle-ad
-      anchor_text: Tryst
-    - url: https://bsky.app/profile/violetrollergirl.com
+    - url: https://bsky.app/profile/aikochimera.com
       icon: bluesky
       classes:
         - fa-brands
       anchor_text: Bluesky
+  home_city: Chicago, IL, USA
+  gender: Woman
   photos:
-    - url: images/rollergirl-on-knees-in-skates.webp
-    - url: images/gallery/fulls/001-easy-breezy-beautiful-country-girl.jpg
-    - url: images/gallery/fulls/010-hot-tub-backshot.jpg
-    - url: images/gallery/fulls/020-red-lingerie-showing-peach.jpg
-    - url: images/gallery/fulls/030-hotel-window.jpg
-    - url: images/gallery/fulls/bathtub-standing-with-stained-glass-windows.jpg
-    - url: images/gallery/fulls/bunny-tie-in-pink-outfit.jpg
-    - url: images/gallery/fulls/handcuffed-to-the-rail.jpg
-    - url: images/gallery/fulls/hello-kitty-panties.jpg
-    - url: images/gallery/fulls/in-blue-mirror-and-black.jpg
-    - url: images/gallery/fulls/kneeling-in-clawfoot-bathtub.jpg
-    - url: images/gallery/fulls/kneeling-on-the-beach-in-bikini.jpg
-    - url: images/gallery/fulls/mansion-villa-at-night.jpg
-    - url: images/gallery/fulls/peaches-n-cream-bra-and-panties.jpg
-    - url: images/gallery/fulls/red-lingerie-lounging-couch.jpg
-    - url: images/gallery/fulls/topless-in-peach-colored-room.jpg
-  home_city: New York, NY, USA
-  gender: Trans woman
+    - url: https://images.squarespace-cdn.com/content/v1/68cbdf9d42372b3109abfe1b/1758191523042-K132O01YMEC7PMH2UX3V/Chimera12891+500kb.jpg
   deposit_methods:
     ZEC:
-      proof_url: https://VioletRollergirl.com/links/zcash
-      proof_img:
-  payment_methods:
+      proof_url: https://aikochimera.com/rates
+      proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/aikochimera.com.png
+- name: Alex Harlowe
+  tagline: Surfer angel of the PNW
+  urls:
+    - url: https://linktr.ee/alexharlowe
+      icon: globe
+      anchor_text: Website
+  home_city: Seattle, WA, USA
+  gender: Woman
+  photos:
+    - url: https://cdn.bsky.app/img/avatar/plain/did:plc:pypjcobquw4drbqxy7dfsyc5/bafkreih5dvo4x3ba2lunsz4co4yx6rbuo2pteh6vtc23rasd4lal4qqlua
+  deposit_methods:
     ZEC:
-    cash:
+      proof_url: https://tryst.link/escort/alexsurfergirl#policies
+      proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.alexsurfergirl.png
 
 - name: Anika Mars
   duo_partner: true
@@ -111,44 +97,6 @@
   bio: >-
     Simultaneously adoring and sadistic to the core, Ashley Paige is both guardian and succubus, and an ideal addition to a date for braver souls. She enjoys physically taxing play dates intended to test your&mdash;my? our??&mdash;endurance, as well as exploit deeply psychological torments that lead to cathartic release.
 
-- name: Aiko Chimera
-  tagline: Intimacy coach and platonic GFE companion in Chicago
-  tags:
-    - GFE
-    - Platonic
-    - Intimacy coaching
-    - Relational coaching
-  urls:
-    - url: https://AikoChimera.com
-      icon: globe
-      anchor_text: Website
-    - url: https://bsky.app/profile/aikochimera.com
-      icon: bluesky
-      classes:
-        - fa-brands
-      anchor_text: Bluesky
-  home_city: Chicago, IL, USA
-  gender: Woman
-  photos:
-    - url: https://images.squarespace-cdn.com/content/v1/68cbdf9d42372b3109abfe1b/1758191523042-K132O01YMEC7PMH2UX3V/Chimera12891+500kb.jpg
-  deposit_methods:
-    ZEC:
-      proof_url: https://aikochimera.com/rates
-      proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/aikochimera.com.png
-- name: Alex Harlowe
-  tagline: Surfer angel of the PNW
-  urls:
-    - url: https://linktr.ee/alexharlowe
-      icon: globe
-      anchor_text: Website
-  home_city: Seattle, WA, USA
-  gender: Woman
-  photos:
-    - url: https://cdn.bsky.app/img/avatar/plain/did:plc:pypjcobquw4drbqxy7dfsyc5/bafkreih5dvo4x3ba2lunsz4co4yx6rbuo2pteh6vtc23rasd4lal4qqlua
-  deposit_methods:
-    ZEC:
-      proof_url: https://tryst.link/escort/alexsurfergirl#policies
-      proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.alexsurfergirl.png
 - name: Ava Lovelace
   urls:
     - url: https://bsky.app/profile/Comelydelights.bsky.social
@@ -210,6 +158,7 @@
   payment_methods:
     ZEC:
     cash:
+
 - name: Bianca Deluca
   urls:
     - url: https://bsky.app/profile/biancadeluca.bsky.social
@@ -623,6 +572,62 @@
     ZEC:
       proof_url: https://VanessaRoseNYC.com
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/vanessarosenyc.com.png
+
+- name: Violet Rollergirl
+  duo_partner: true # Lol, it me.
+  tagline: Submissive power princess, sinfully skilled at skincraft
+  tags:
+    - Bisexual
+    - Bondage
+    - Bottom
+    - GFE
+    - Kinky
+    - Playful
+    - Sapiosexual
+    - Snuggles
+  roles:
+    - submissive
+  urls:
+    - url: https://VioletRollergirl.com
+      icon: globe
+      anchor_text: Website
+    - url: https://tryst.link/escort/violetrollergirl
+      icon: rectangle-ad
+      anchor_text: Tryst
+    - url: https://bsky.app/profile/violetrollergirl.com
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
+  photos:
+    - url: images/rollergirl-on-knees-in-skates.webp
+    - url: images/gallery/fulls/001-easy-breezy-beautiful-country-girl.jpg
+    - url: images/gallery/fulls/010-hot-tub-backshot.jpg
+    - url: images/gallery/fulls/020-red-lingerie-showing-peach.jpg
+    - url: images/gallery/fulls/030-hotel-window.jpg
+    - url: images/gallery/fulls/bathtub-standing-with-stained-glass-windows.jpg
+    - url: images/gallery/fulls/bunny-tie-in-pink-outfit.jpg
+    - url: images/gallery/fulls/handcuffed-to-the-rail.jpg
+    - url: images/gallery/fulls/hello-kitty-panties.jpg
+    - url: images/gallery/fulls/in-blue-mirror-and-black.jpg
+    - url: images/gallery/fulls/kneeling-in-clawfoot-bathtub.jpg
+    - url: images/gallery/fulls/kneeling-on-the-beach-in-bikini.jpg
+    - url: images/gallery/fulls/mansion-villa-at-night.jpg
+    - url: images/gallery/fulls/peaches-n-cream-bra-and-panties.jpg
+    - url: images/gallery/fulls/red-lingerie-lounging-couch.jpg
+    - url: images/gallery/fulls/topless-in-peach-colored-room.jpg
+  home_city: New York, NY, USA
+  gender: Trans woman
+  bio: >-
+
+  deposit_methods:
+    ZEC:
+      proof_url: https://VioletRollergirl.com/links/zcash
+      proof_img:
+  payment_methods:
+    ZEC:
+    cash:
+
 - name: Winter Leigh
   urls:
     - url: https://WinterLeigh.net
