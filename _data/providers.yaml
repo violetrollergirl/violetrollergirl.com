@@ -96,6 +96,10 @@
       proof_url: https://tryst.link/escort/alexsurfergirl#policies
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.alexsurfergirl.png
 - name: Ava Lovelace
+  tagline: Accidentally overeducated and kinky
+  tags:
+    - Kinky
+    - Naturalist
   urls:
     - url: https://bsky.app/profile/Comelydelights.bsky.social
       icon: bluesky
@@ -157,6 +161,7 @@
     ZEC:
     cash:
 - name: Bianca Deluca
+  tagline: Low vol, high energy cutie in western WA
   urls:
     - url: https://bsky.app/profile/biancadeluca.bsky.social
       icon: bluesky
@@ -227,6 +232,11 @@
       proof_url: https://MeetChristinaBlair.com/faq
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/meetchristinablair.com.png
 - name: Creator X
+  tagline: Mad scientist of your dreams or nightmares
+  tags:
+    - Artist
+  roles:
+    - Dominant
   urls:
     - url: https://tryst.link/bdsm/creatorx
       icon: rectangle-ad
@@ -346,6 +356,9 @@
       anchor_text: Bluesky
   home_city: Boston, MA, USA
   gender: Woman
+  photos:
+    - url: https://media-v2.tryst.a4cdn.org/profiles/23182b0f-dc42-4b16-bb59-2048b6b42478/photos/c62b375b-8c20-4d4b-b033-28cefdcc331c/large.avif
+      alt: Profile photo of Eve Vel
   deposit_methods:
     ZEC:
       proof_url: https://tryst.link/escort/evevel#policies
@@ -395,6 +408,9 @@
       anchor_text: Bluesky
   home_city: Portland, OR, USA
   gender: Woman
+  photos:
+    - url: https://www.paramourpages.com/hosted/www.heatherrioux.bz/images/heather-rioux-5-04-lb.jpg
+      alt: Profile photo of Heather Rioux
   deposit_methods:
     ZEC:
       proof_url: https://HeatherRioux.bz/#gratuity
@@ -442,6 +458,9 @@
       anchor_text: Website
   home_city: New York, NY, USA
   gender: Woman
+  photos:
+    - url: https://julietjae.ch/images/799/29218057/84A8E69B-9419-43EF-BF57-AA76F4A89109-g2ZfaUYu0TpX9mBCqm3OEw.jpg
+      alt: Profile photo of Juliet Jae
   deposit_methods:
     ZEC:
       proof_url: https://JulietJae.ch/inquire/
@@ -451,22 +470,37 @@
     ZEC:
 - name: Lauren Love
   urls:
+    - url: https://laurenlovenyc.com/
+      icon: globe
+      anchor_text: Website
     - url: https://tryst.link/escort/laurennyc
       icon: rectangle-ad
       anchor_text: Tryst
+    - url: https://bsky.app/profile/withlauren.bsky.social
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
   home_city: New York, NY, USA
   gender: Woman
+  photos:
+    - url: https://horizons-cdn.hostinger.com/c6d5aeb4-b3ac-46f8-a1f4-218f8a8a323d/lauren-blue-3-L5Tai.jpg
+      alt: Profile photo of Lauren Love
   deposit_methods:
     ZEC:
       proof_url: https://tryst.link/escort/laurennyc#policies
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.laurennyc.png
 - name: Lilac
+  tagline: Sweet, sensual, stimulating
   urls:
     - url: https://tryst.link/escort/lilachoney
       icon: rectangle-ad
       anchor_text: Tryst
   home_city: New York, NY, USA
   gender: Trans non-binary
+  photos:
+    - url: https://media-v2.tryst.a4cdn.org/profiles/73c1eae6-62e7-4da3-9a35-892ecbbb6733/photos/2faa463e-d337-4e2c-b11f-ccb5fb7e85d8/large.avif
+      alt: Profile photo of Lilac
   deposit_methods:
     ZEC:
       proof_url: https://tryst.link/escort/lilachoney#policies
@@ -494,6 +528,9 @@
       anchor_text: Bluesky
   home_city: Portland, OR, USA
   gender: Man
+  photos:
+    - url: https://mxleomars.com/images/mx-sfw-9.jpeg
+      alt: Profile photo of Leo Mars
   deposit_methods:
     ZEC:
       proof_url: https://mxleomars.com/prices#payment
@@ -522,12 +559,24 @@
       proof_url: https://DateLozenge.com/etiquette
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/datelozenge.com.png
 - name: Maddy Foxglove
+  tagline: superlative clit ~ juicy nympho ~ art you can suck
   urls:
     - url: https://campsite.bio/maddyfoxglove
       icon: globe
       anchor_text: Website
+    - url: https://tryst.link/escort/maddy-foxglove
+      icon: rectangle-ad
+      anchor_text: Tryst
+    - url: https://bsky.app/profile/maddyfoxglove.bsky.social
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
   home_city: San Francisco, CA, USA
   gender: Trans woman
+  photos:
+    - url: https://cdn.bsky.app/img/avatar/plain/did:plc:daloztdhq7ty3vvuz3q6ohnh/bafkreibkzv6fzgegj3jbrjxi7ed3aprako7aabrrssim7zyyaolzxj5ira
+      alt: Profile photo of Maddy Foxglove
   deposit_methods:
     ZEC:
       proof_url: https://tryst.link/escort/maddy-foxglove
@@ -560,10 +609,24 @@
   bio: >-
     Playfully controlling and seductively sadistic, Master Apex is that rare BDSM dominant who is at once devious and mischevious yet empathic and caring. Apex draws out your darkest desires, and is unmatched at turning Hell into Heaven&mdash;and back again.
 - name: Mystie Bliss
+  tagline: Big Booty Beauty Kinky GFE
+  tags:
+    - GFE
+    - Kinky
   urls:
     - url: https://tryst.link/escort/mystie-bliss
+      icon: rectangle-ad
+      anchor_text: Tryst
+    - url: https://bsky.app/profile/mystie-bliss.bsky.social
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
   home_city: Olympia, WA, USA
   gender: Woman
+  photos:
+    - url: https://cdn.bsky.app/img/avatar/plain/did:plc:axhgervzxxyotpntnhuoytp4/bafkreict5qzcuizx7aublpr47k2uaszmleu7nlv2vxjvqcqex4z3527fey
+      alt: Profile photo of Mystie Bliss
   deposit_methods:
     ZEC:
       proof_url: https://tryst.link/escort/mystie-bliss#policies
@@ -621,6 +684,7 @@
     - Bisexual
     - Couples-friendly
     - Affectionate
+    - Girl next door
   urls:
     - url: https://SylviaGlade.com
       icon: globe
@@ -724,6 +788,11 @@
     ZEC:
     cash:
 - name: Winter Leigh
+  tagline: Pin-Up Queen of Rhode Island
+  tags:
+    - Fetish
+    - Burlesque
+    - Pin-up
   urls:
     - url: https://WinterLeigh.net
       icon: globe
