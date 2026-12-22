@@ -1,44 +1,5 @@
 # Provider listing for both my duos and the Zcash Companion Directory.
 ---
-- name: Aiko Chimera
-  tagline: Intimacy coach and platonic GFE companion in Chicago
-  tags:
-    - GFE
-    - Platonic
-    - Intimacy coaching
-    - Relational coaching
-  urls:
-    - url: https://AikoChimera.com
-      icon: globe
-      anchor_text: Website
-    - url: https://bsky.app/profile/aikochimera.com
-      icon: bluesky
-      classes:
-        - fa-brands
-      anchor_text: Bluesky
-  home_city: Chicago, IL, USA
-  gender: Woman
-  photos:
-    - url: https://images.squarespace-cdn.com/content/v1/68cbdf9d42372b3109abfe1b/1758191523042-K132O01YMEC7PMH2UX3V/Chimera12891+500kb.jpg
-  deposit_methods:
-    ZEC:
-      proof_url: https://aikochimera.com/rates
-      proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/aikochimera.com.png
-- name: Alex Harlowe
-  tagline: Surfer angel of the PNW
-  urls:
-    - url: https://linktr.ee/alexharlowe
-      icon: globe
-      anchor_text: Website
-  home_city: Seattle, WA, USA
-  gender: Woman
-  photos:
-    - url: https://cdn.bsky.app/img/avatar/plain/did:plc:pypjcobquw4drbqxy7dfsyc5/bafkreih5dvo4x3ba2lunsz4co4yx6rbuo2pteh6vtc23rasd4lal4qqlua
-  deposit_methods:
-    ZEC:
-      proof_url: https://tryst.link/escort/alexsurfergirl#policies
-      proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.alexsurfergirl.png
-
 - name: Anika Mars
   duo_partner: true
   tagline: Expansively deviant, svelte domina of the redder star
@@ -96,7 +57,44 @@
       anchor_text: Bluesky
   bio: >-
     Simultaneously adoring and sadistic to the core, Ashley Paige is both guardian and succubus, and an ideal addition to a date for braver souls. She enjoys physically taxing play dates intended to test your&mdash;my? our??&mdash;endurance, as well as exploit deeply psychological torments that lead to cathartic release.
-
+- name: Aiko Chimera
+  tagline: Intimacy coach and platonic GFE companion in Chicago
+  tags:
+    - GFE
+    - Platonic
+    - Intimacy coaching
+    - Relational coaching
+  urls:
+    - url: https://AikoChimera.com
+      icon: globe
+      anchor_text: Website
+    - url: https://bsky.app/profile/aikochimera.com
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
+  home_city: Chicago, IL, USA
+  gender: Woman
+  photos:
+    - url: https://images.squarespace-cdn.com/content/v1/68cbdf9d42372b3109abfe1b/1758191523042-K132O01YMEC7PMH2UX3V/Chimera12891+500kb.jpg
+  deposit_methods:
+    ZEC:
+      proof_url: https://aikochimera.com/rates
+      proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/aikochimera.com.png
+- name: Alex Harlowe
+  tagline: Surfer angel of the PNW
+  urls:
+    - url: https://linktr.ee/alexharlowe
+      icon: globe
+      anchor_text: Website
+  home_city: Seattle, WA, USA
+  gender: Woman
+  photos:
+    - url: https://cdn.bsky.app/img/avatar/plain/did:plc:pypjcobquw4drbqxy7dfsyc5/bafkreih5dvo4x3ba2lunsz4co4yx6rbuo2pteh6vtc23rasd4lal4qqlua
+  deposit_methods:
+    ZEC:
+      proof_url: https://tryst.link/escort/alexsurfergirl#policies
+      proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.alexsurfergirl.png
 - name: Ava Lovelace
   urls:
     - url: https://bsky.app/profile/Comelydelights.bsky.social
@@ -158,7 +156,6 @@
   payment_methods:
     ZEC:
     cash:
-
 - name: Bianca Deluca
   urls:
     - url: https://bsky.app/profile/biancadeluca.bsky.social
@@ -212,10 +209,16 @@
       proof_url: https://BiancaStone.xyz/crypto
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/biancastone.xyz.png
 - name: Christina Blair
+  tagline: Sharp tongue, sweet disposition
   urls:
     - url: https://MeetChristinaBlair.com
       icon: globe
       anchor_text: Website
+    - url: https://bsky.app/profile/christinablair.bsky.social
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
   gender: Woman
   photos:
     - url: https://images.squarespace-cdn.com/content/v1/65463d5439dde777e74e5319/473a224f-f9fd-4134-ac50-b35e4afd4329/Facetune_01-07-2025-14-15-08.jpg
@@ -250,6 +253,9 @@
     - url: https://DollAki.com
       icon: globe
       anchor_text: Website
+  photos:
+    - url: https://cdn.myportfolio.com/711c3819-d9fa-4a56-94f6-b31cc59fa08f/ac8f48c7-c76a-4277-bca6-4df1de2968cc.jpg?h=d6e29ed90268649819a256e45d5b2b3f
+      alt: Profile photo of Doll Aki
   home_city: Vancouver, BC, Canada
   gender: Trans woman
   deposit_methods:
@@ -345,10 +351,26 @@
       proof_url: https://tryst.link/escort/evevel#policies
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.evevel.png
 - name: Evie NYC
+  tagline: NYC's punk princess
+  tags:
+    - Bisexual
+    - Pansexual
+    - Playful
+    - Sensual
+  roles:
+    - Switch
   urls:
     - url: https://MeetEvieNYC.com
       icon: globe
       anchor_text: Website
+    - url: https://tryst.link/escort/eviee
+      icon: rectangle-ad
+      anchor_text: Tryst
+    - url: https://bsky.app/profile/meetevienyc.bsky.social
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
   home_city: New York, NY, USA
   gender: Woman
   photos:
@@ -378,10 +400,21 @@
       proof_url: https://HeatherRioux.bz/#gratuity
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/heatherrioux.bz.png
 - name: Imogen
+  tagline: Renaissance woman
+  tags:
+    - Kink-friendly
+    - Sensual
+    - Travel companion
   urls:
     - url: https://OnlyImogen.com
       icon: globe
       anchor_text: Website
+    - url: https://tryst.link/escort/imogen
+      icon: rectangle-ad
+      anchor_text: Tryst
+  photos:
+    - url: https://images.squarespace-cdn.com/content/v1/5fecf27a78965c3d27bd4d22/a424b3a3-db97-44ac-99d7-7ca5ede73a48/DSC00314.jpg
+      alt: Profile photo of Imogen
   home_city: New York, NY, USA
   gender: Woman
   deposit_methods:
@@ -389,10 +422,14 @@
       proof_url: https://tryst.link/escort/imogen#policies
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.imogen.png
 - name: Jade Skye
+  tagline: Your bubbly brainy babe
   urls:
     - url: https://Hi-Jade-Skye.com
       icon: globe
       anchor_text: Website
+  photos:
+    - url: https://images.squarespace-cdn.com/content/v1/65bd95d05232302b8f7ad1c1/1770944371949-Z7WTXEWPDE8Q7AOB4UBM/IMG_3852.png
+      alt: Profile photo of Jade Skye
   gender: Woman
   deposit_methods:
     ZEC:
@@ -475,6 +512,9 @@
       classes:
         - fa-brands
       anchor_text: Bluesky
+  photos:
+    - url: https://static.wixstatic.com/media/8e6abc_29dcfa4e16e5406ea94407c127842d50~mv2.jpg/v1/fit/w_1308,h_504,q_90,enc_avif,quality_auto/8e6abc_29dcfa4e16e5406ea94407c127842d50~mv2.jpg
+      alt: Profile photo of Lozenge
   home_city: San Francisco, CA, USA
   gender: Woman
   deposit_methods:
@@ -529,10 +569,18 @@
       proof_url: https://tryst.link/escort/mystie-bliss#policies
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.escort.mystie-bliss.png
 - name: Priestess Epiphany
+  tagline: Experience. Euphoria. Epiphany.
+  tags:
+    - Worship
+  roles:
+    - Dominant
   urls:
     - url: https://PriestessEpiphany.com
       icon: globe
       anchor_text: Website
+  photos:
+    - url: https://static.wixstatic.com/media/77f864_d842417ad51944779dc3335c380cf007~mv2.jpg
+      alt: Profile photo of Priestess Epiphany
   home_city: New York, NY, USA
   gender: Woman
   deposit_methods:
@@ -540,10 +588,26 @@
       proof_url: https://tryst.link/bdsm/priestessepiphany#contact
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/tryst.link.bdsm.priestessepiphany.png
 - name: Remi Taylor
+  tagline: Visual artist and dancer drawn to genuine connection
+  tags:
+    - Sensual
+    - Dancer
+    - Artist
+    - Travel companion
+  roles:
+    - Dominant
   urls:
     - url: https://RemiTaylor.me
       icon: globe
       anchor_text: Website
+    - url: https://bsky.app/profile/remitaylor.bsky.social
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
+  photos:
+    - url: https://remitaylor.me/wp-content/uploads/2026/02/bordelle-set-in-the-mirror-819x1024.png
+      alt: Profile photo of Remi Taylor
   home_city: New York, NY, USA
   gender: Woman
   deposit_methods:
@@ -551,10 +615,27 @@
       proof_url: https://RemiTaylor.me/contact/
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/remitaylor.me.png
 - name: Sylvia Glade
+  tagline: Silly, affectionate, & authentic companion in NYC
+  tags:
+    - GFE
+    - Bisexual
+    - Couples-friendly
+    - Affectionate
   urls:
     - url: https://SylviaGlade.com
       icon: globe
       anchor_text: Website
+    - url: https://tryst.link/escort/sylvia-glade
+      icon: rectangle-ad
+      anchor_text: Tryst
+    - url: https://bsky.app/profile/sylviaglade.bsky.social
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
+  photos:
+    - url: https://sylviaglade.com/wp-content/uploads/2026/02/IMG_3981-767x1024.jpg
+      alt: Profile photo of Sylvia Glade
   home_city: New York, NY, USA
   gender: Woman
   deposit_methods:
@@ -562,17 +643,32 @@
       proof_url: https://SylviaGlade.com/rates/
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/sylviaglade.com.png
 - name: Vanessa Rose
+  tagline: Something real in a city that moves fast
+  tags:
+    - GFE
+    - Playful
+    - Sensual
   urls:
     - url: https://VanessaRoseNYC.com
       icon: globe
       anchor_text: Website
+    - url: https://tryst.link/escort/vanessa-477
+      icon: rectangle-ad
+      anchor_text: Tryst
+    - url: https://bsky.app/profile/vanessarosenyc.bsky.social
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
+  photos:
+    - url: https://images.squarespace-cdn.com/content/v1/67b8e6ec90520f0e6dfa47d2/649deedf-01cc-47ec-a1e5-a5659e5423ec/PIC00329.jpg
+      alt: Profile photo of Vanessa Rose
   home_city: New York, NY, USA
   gender: Woman
   deposit_methods:
     ZEC:
       proof_url: https://VanessaRoseNYC.com
       proof_img: resources/for-clients/using-cryptocurrency/finding-providers/zcash-proof-images/vanessarosenyc.com.png
-
 - name: Violet Rollergirl
   duo_partner: true # Lol, it me.
   tagline: Submissive power princess, sinfully skilled at skincraft
@@ -627,7 +723,6 @@
   payment_methods:
     ZEC:
     cash:
-
 - name: Winter Leigh
   urls:
     - url: https://WinterLeigh.net
