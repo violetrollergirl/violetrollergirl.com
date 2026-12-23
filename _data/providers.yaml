@@ -68,6 +68,9 @@
     - url: https://AikoChimera.com
       icon: globe
       anchor_text: Website
+    - url: https://tryst.link/escort/aiko-chimera
+      icon: rectangle-ad
+      anchor_text: Tryst
     - url: https://bsky.app/profile/aikochimera.com
       icon: bluesky
       classes:
@@ -75,6 +78,8 @@
       anchor_text: Bluesky
   home_city: Chicago, IL, USA
   gender: Woman
+  pronouns:
+    - She
   photos:
     - url: https://images.squarespace-cdn.com/content/v1/68cbdf9d42372b3109abfe1b/1758191523042-K132O01YMEC7PMH2UX3V/Chimera12891+500kb.jpg
   deposit_methods:
@@ -87,8 +92,19 @@
     - url: https://linktr.ee/alexharlowe
       icon: globe
       anchor_text: Website
+    - url: https://tryst.link/escort/alexsurfergirl
+      icon: rectangle-ad
+      anchor_text: Tryst
+    - url: https://bsky.app/profile/alexharlowe.bsky.social
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
   home_city: Seattle, WA, USA
   gender: Woman
+  pronouns:
+    - She
+    - Her
   photos:
     - url: https://cdn.bsky.app/img/avatar/plain/did:plc:pypjcobquw4drbqxy7dfsyc5/bafkreih5dvo4x3ba2lunsz4co4yx6rbuo2pteh6vtc23rasd4lal4qqlua
   deposit_methods:
@@ -101,6 +117,9 @@
     - Kinky
     - Naturalist
   urls:
+    - url: https://tryst.link/escort/comelydelights
+      icon: rectangle-ad
+      anchor_text: Tryst
     - url: https://bsky.app/profile/Comelydelights.bsky.social
       icon: bluesky
       classes:
@@ -108,6 +127,9 @@
       anchor_text: bluesky
   home_city: New York, NY, USA
   gender: Woman
+  pronouns:
+    - She
+    - Her
   photos:
     - url: https://media-v2.tryst.a4cdn.org/profiles/ca96aace-363e-4b4c-8048-3ec68ab52233/photos/70e999e3-c547-41bb-8aab-ae2b05da7dc9/large.avif
   deposit_methods:
@@ -163,11 +185,15 @@
 - name: Bianca Deluca
   tagline: Low vol, high energy cutie in western WA
   urls:
+    - url: https://tryst.link/escort/biancadeluca
+      icon: rectangle-ad
+      anchor_text: Tryst
     - url: https://bsky.app/profile/biancadeluca.bsky.social
       icon: bluesky
       classes:
         - fa-brands
       anchor_text: Bluesky
+  home_city: Seattle, WA, USA
   gender: Woman
   photos:
     - url: https://cdn.bsky.app/img/avatar/plain/did:plc:6b2dq3nmahe3y4yxyjhqxyxz/bafkreiak5ykyguvhgmb2ebpekw5s43r3wq65fsbfnfzqerk37nlhp4363i
@@ -278,6 +304,9 @@
     - url: https://MeetChristinaBlair.com
       icon: globe
       anchor_text: Website
+    - url: https://tryst.link/escort/christinablairnyc
+      icon: rectangle-ad
+      anchor_text: Tryst
     - url: https://bsky.app/profile/christinablair.bsky.social
       icon: bluesky
       classes:
@@ -285,6 +314,10 @@
       anchor_text: Bluesky
   home_city: New York, NY, USA
   gender: Woman
+  pronouns:
+    - She
+    - Her
+    - Hers
   photos:
     - url: https://images.squarespace-cdn.com/content/v1/65463d5439dde777e74e5319/473a224f-f9fd-4134-ac50-b35e4afd4329/Facetune_01-07-2025-14-15-08.jpg
   deposit_methods:
@@ -308,6 +341,9 @@
       anchor_text: Bluesky
   home_city: New York, NY, USA
   gender: Woman
+  pronouns:
+    - She
+    - They
   photos:
     - url: https://media-v2.tryst.a4cdn.org/profiles/0c8e85cb-caf8-495c-af48-694a3d59f085/photos/88203ac9-514e-45ae-a03e-bc4275ba383e/large.avif
   deposit_methods:
@@ -319,15 +355,28 @@
     - GFE
     - Cyberpunk
     - Goth
+  roles:
+    - submissive
   urls:
     - url: https://DollAki.com
       icon: globe
       anchor_text: Website
+    - url: https://tryst.link/escort/dollaki
+      icon: rectangle-ad
+      anchor_text: Tryst
+    - url: https://bsky.app/profile/dollaki.com
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
+  home_city: Vancouver, BC, Canada
+  gender: Trans woman
+  pronouns:
+    - She
+    - Her
   photos:
     - url: https://cdn.myportfolio.com/711c3819-d9fa-4a56-94f6-b31cc59fa08f/ac8f48c7-c76a-4277-bca6-4df1de2968cc.jpg?h=d6e29ed90268649819a256e45d5b2b3f
       alt: Profile photo of Doll Aki
-  home_city: Vancouver, BC, Canada
-  gender: Trans woman
   deposit_methods:
     ZEC:
       proof_url: https://DollAki.com/booking-1
@@ -352,6 +401,9 @@
       anchor_text: Bluesky
   home_city: Chicago, IL, USA
   gender: Woman
+  pronouns:
+    - She
+    - Her
   photos:
     - url: https://assets.zyrosite.com/AQEDaEapN8fkM79y/elena--02-blur-m2W8zJVGJZc4Rzyp.jpg
   deposit_methods:
@@ -416,6 +468,10 @@
       anchor_text: Bluesky
   home_city: Boston, MA, USA
   gender: Woman
+  pronouns:
+    - She
+    - Her
+    - Hers
   photos:
     - url: https://media-v2.tryst.a4cdn.org/profiles/23182b0f-dc42-4b16-bb59-2048b6b42478/photos/c62b375b-8c20-4d4b-b033-28cefdcc331c/large.avif
       alt: Profile photo of Eve Vel
@@ -446,6 +502,9 @@
       anchor_text: Bluesky
   home_city: New York, NY, USA
   gender: Woman
+  pronouns:
+    - She
+    - Her
   photos:
     - url: https://images.squarespace-cdn.com/content/v1/676b4d50b5ce213ae7f4a1b1/14e0ce48-3cf9-4ada-a2bd-a53d88c98ba9/e2.jpeg
   deposit_methods:
@@ -493,6 +552,8 @@
       alt: Profile photo of Imogen
   home_city: New York, NY, USA
   gender: Woman
+  pronouns:
+    - She
   deposit_methods:
     ZEC:
       proof_url: https://tryst.link/escort/imogen#policies
@@ -503,10 +564,22 @@
     - url: https://Hi-Jade-Skye.com
       icon: globe
       anchor_text: Website
+    - url: https://tryst.link/escort/jade-skye
+      icon: rectangle-ad
+      anchor_text: Tryst
+    - url: https://bsky.app/profile/jade-skye.bsky.social
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
+  gender: Woman
+  pronouns:
+    - She
+    - Her
+  home_city: New York, NY, USA
   photos:
     - url: https://images.squarespace-cdn.com/content/v1/65bd95d05232302b8f7ad1c1/1770944371949-Z7WTXEWPDE8Q7AOB4UBM/IMG_3852.png
       alt: Profile photo of Jade Skye
-  gender: Woman
   deposit_methods:
     ZEC:
       proof_url: https://tryst.link/escort/jade-skye#policies
@@ -516,8 +589,14 @@
     - url: https://JulietJae.ch
       icon: globe
       anchor_text: Website
+    - url: https://tryst.link/escort/julietjae
+      icon: rectangle-ad
+      anchor_text: Tryst
   home_city: New York, NY, USA
   gender: Woman
+  pronouns:
+    - She
+    - Her
   photos:
     - url: https://julietjae.ch/images/799/29218057/84A8E69B-9419-43EF-BF57-AA76F4A89109-g2ZfaUYu0TpX9mBCqm3OEw.jpg
       alt: Profile photo of Juliet Jae
@@ -547,6 +626,10 @@
       anchor_text: Bluesky
   home_city: New York, NY, USA
   gender: Woman
+  pronouns:
+    - She
+    - Her
+    - Hers
   photos:
     - url: https://horizons-cdn.hostinger.com/c6d5aeb4-b3ac-46f8-a1f4-218f8a8a323d/lauren-blue-3-L5Tai.jpg
       alt: Profile photo of Lauren Love
@@ -562,6 +645,9 @@
       anchor_text: Tryst
   home_city: New York, NY, USA
   gender: Trans non-binary
+  pronouns:
+    - They
+    - Them
   photos:
     - url: https://media-v2.tryst.a4cdn.org/profiles/73c1eae6-62e7-4da3-9a35-892ecbbb6733/photos/2faa463e-d337-4e2c-b11f-ccb5fb7e85d8/large.avif
       alt: Profile photo of Lilac
@@ -590,6 +676,9 @@
       anchor_text: Bluesky
   home_city: Portland, OR, USA
   gender: Man
+  pronouns:
+    - He
+    - They
   photos:
     - url: https://mxleomars.com/images/mx-sfw-9.jpeg
       alt: Profile photo of Leo Mars
@@ -643,6 +732,9 @@
       anchor_text: Bluesky
   home_city: San Francisco, CA, USA
   gender: Trans woman
+  pronouns:
+    - She
+    - Her
   photos:
     - url: https://cdn.bsky.app/img/avatar/plain/did:plc:daloztdhq7ty3vvuz3q6ohnh/bafkreibkzv6fzgegj3jbrjxi7ed3aprako7aabrrssim7zyyaolzxj5ira
       alt: Profile photo of Maddy Foxglove
@@ -693,6 +785,8 @@
       anchor_text: Bluesky
   home_city: Olympia, WA, USA
   gender: Woman
+  pronouns:
+    - She
   photos:
     - url: https://cdn.bsky.app/img/avatar/plain/did:plc:axhgervzxxyotpntnhuoytp4/bafkreict5qzcuizx7aublpr47k2uaszmleu7nlv2vxjvqcqex4z3527fey
       alt: Profile photo of Mystie Bliss
@@ -710,11 +804,22 @@
     - url: https://PriestessEpiphany.com
       icon: globe
       anchor_text: Website
+    - url: https://tryst.link/bdsm/priestessepiphany
+      icon: rectangle-ad
+      anchor_text: Tryst
+    - url: https://bsky.app/profile/amoreuse.bsky.social
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
+  home_city: New York, NY, USA
+  gender: Woman
+  pronouns:
+    - She
+    - Her
   photos:
     - url: https://static.wixstatic.com/media/77f864_d842417ad51944779dc3335c380cf007~mv2.jpg
       alt: Profile photo of Priestess Epiphany
-  home_city: New York, NY, USA
-  gender: Woman
   deposit_methods:
     ZEC:
       proof_url: https://tryst.link/bdsm/priestessepiphany#contact
@@ -732,6 +837,9 @@
     - url: https://RemiTaylor.me
       icon: globe
       anchor_text: Website
+    - url: https://tryst.link/escort/remitaylor
+      icon: rectangle-ad
+      anchor_text: Tryst
     - url: https://bsky.app/profile/remitaylor.bsky.social
       icon: bluesky
       classes:
@@ -742,6 +850,8 @@
       alt: Profile photo of Remi Taylor
   home_city: New York, NY, USA
   gender: Woman
+  pronouns:
+    - She
   deposit_methods:
     ZEC:
       proof_url: https://RemiTaylor.me/contact/
@@ -766,11 +876,14 @@
       classes:
         - fa-brands
       anchor_text: Bluesky
+  home_city: New York, NY, USA
+  gender: Woman
+  pronouns:
+    - She
+    - Her
   photos:
     - url: https://sylviaglade.com/wp-content/uploads/2026/02/IMG_3981-767x1024.jpg
       alt: Profile photo of Sylvia Glade
-  home_city: New York, NY, USA
-  gender: Woman
   deposit_methods:
     ZEC:
       proof_url: https://SylviaGlade.com/rates/
@@ -793,11 +906,15 @@
       classes:
         - fa-brands
       anchor_text: Bluesky
+  home_city: New York, NY, USA
+  gender: Woman
+  pronouns:
+    - She
+    - Her
+    - Hers
   photos:
     - url: https://images.squarespace-cdn.com/content/v1/67b8e6ec90520f0e6dfa47d2/649deedf-01cc-47ec-a1e5-a5659e5423ec/PIC00329.jpg
       alt: Profile photo of Vanessa Rose
-  home_city: New York, NY, USA
-  gender: Woman
   deposit_methods:
     ZEC:
       proof_url: https://VanessaRoseNYC.com
@@ -828,6 +945,11 @@
       classes:
         - fa-brands
       anchor_text: Bluesky
+  home_city: New York, NY, USA
+  gender: Trans woman
+  pronouns:
+    - She
+    - Her
   photos:
     - url: images/rollergirl-on-knees-in-skates.webp
     - url: images/gallery/fulls/001-easy-breezy-beautiful-country-girl.jpg
@@ -845,8 +967,6 @@
     - url: images/gallery/fulls/peaches-n-cream-bra-and-panties.jpg
     - url: images/gallery/fulls/red-lingerie-lounging-couch.jpg
     - url: images/gallery/fulls/topless-in-peach-colored-room.jpg
-  home_city: New York, NY, USA
-  gender: Trans woman
   bio: >-
 
   deposit_methods:
@@ -866,8 +986,19 @@
     - url: https://WinterLeigh.net
       icon: globe
       anchor_text: Website
+    - url: https://tryst.link/escort/winterleighxxx
+      icon: rectangle-ad
+      anchor_text: Tryst
+    - url: https://bsky.app/profile/pinupbaddie777.bsky.social
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
   home_city: Providence, RI, USA
   gender: Woman
+  pronouns:
+    - She
+    - Her
   photos:
     - url: https://static.wixstatic.com/media/5c2a50_661fb8f20c9b4285827da4d3bbc5d235~mv2.jpg/v1/fill/w_365,h_750,al_c,q_80,enc_avif,quality_auto/5c2a50_661fb8f20c9b4285827da4d3bbc5d235~mv2.jpg
   deposit_methods:
