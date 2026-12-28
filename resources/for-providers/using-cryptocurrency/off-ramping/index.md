@@ -39,6 +39,7 @@ In the traditional financial system, spending money comes with a privacy trade-o
     1. [Buying phone services with cryptocurrency](#buying-phone-services-with-cryptocurrency)
     1. [Buying VPN services with cryptocurrency](#buying-vpn-services-with-cryptocurrency)
     1. [Buying server hosting (VPS) services with cryptocurrency](#buying-server-hosting-vps-services-with-cryptocurrency)
+    1. [Buying customer relationship management (CRM) software with cryptocurrency](#buying-customer-relationship-management-crm-software-with-cryptocurrency)
     1. [Paying for client screening services with cryptocurrency](#paying-for-client-screening-services-with-cryptocurrency)
     1. [ZECMap: a global Zcash business directory](#zecmap-a-global-zcash-business-directory)
 1. [Fund a traditional payment card using cryptocurrency](#fund-a-traditional-payment-card-using-cryptocurrency)
@@ -269,7 +270,20 @@ Here are my favorite options for that:
 For providers with more technical skill, running our own Web site or other Internet communications infrastructure can be a big win because it provides business continuity, disaster recovery, and other reliability planning benefits. [ServerHunter.com](https://serverhunter.com/){:target="_blank"} is a site that lets you browse many dozens of thousands of offerings and filter them for which cloud hosting, dedicated server, or virtual private server (VPS) companies will accept Bitcoin or "altcoin" (cryptocurrency) payments.
 
 {:.align-center}
-{% include link-as-button.md anchor_text="Find crypto-friendly server hosts" url="https://www.serverhunter.com/#query=payment_methods:%28altcoin+AND+bitcoin%29" %}
+{% include link-as-button.md anchor_text="Find crypto-friendly server hosts" url="https://www.serverhunter.com/#query=payment_methods:%28altcoin+AND+bitcoin%29" target="_blank" %}
+
+### Buying customer relationship management (CRM) software with cryptocurrency
+
+For busy sex workers, keeping track of leads, clients, bookings, revenue, and associated business expenses is where tools such as CRMs and budgeting software really helps. I know of only one such tool made by colleagues in the escorting industry, and it's truly a unique offering.
+
+[Sweetwater](https://get-sweetwater.netlify.app/) is "a private ledger for appointment-based work. Track what you earn, what it costs you, and what is actually left, without handing your records to anyone." Unlike most tools, Sweetwater is not a website, and it has no servers that hold your data. It is a fully self-contained Web app that can be downloaded and run entirely on your device, with no active network connection, ensuring your customer and business records never touch a computer system you haven't sent them to. There simply is no cloud storage, no servers to log in to, no accounts to create, and no subscription to purchase.
+
+The Sweetwater app is not distributed from an app store, but from a regular web page. It costs between $25 and $100 USD, offered on a sliding scale to sex workers for whom cost is a barrier. And, yes, in addition to the typical payment methods, the authors accept shielded ZEC. Contact them directly via their support email address to access those payment options.
+
+{:.align-center}
+{% include link-as-button.md anchor_text="Get Sweetwater" url="https://get-sweetwater.netlify.app/" target="_blank" %}
+
+The Sweetwater software is designed and written by a trusted friene of mine, so I recommend it on that basis.
 
 ### Paying for client screening services with cryptocurrency
 
