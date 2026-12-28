@@ -16,7 +16,7 @@
 /* Every color comes from the site's own tokens (main.css + ZECsy overlay), with
    the original teal/dark values as fallbacks, so light, dark and the default
    theme all work without edits. */
-#provider-directory {
+#provider-directory, .item-tags {
   --pd-accent: var(--accent, #34a58e);
   --pd-gold: var(--gold, #34a58e);
   --pd-on-accent: var(--on-accent, #fff);
@@ -81,9 +81,8 @@
   border: 1px solid var(--pd-border); border-radius: 10px; box-shadow: 0 2px 12px var(--pd-shadow); }
 #provider-directory .provider[hidden] { display: none; }
 #provider-directory .provider:target { padding: 0; }   /* keep the site's gold deep-link glow, drop its side padding */
-#provider-directory .provider > header, #provider-directory .provider > .pd-tags, #provider-directory .provider > .pd-facts,
+#provider-directory .provider > header, #provider-directory .provider > .pd-facts,
 #provider-directory .provider > .p-note, #provider-directory .provider > .button-container { margin: 0; padding: 1em 1.25em 0; }
-#provider-directory .provider > .pd-tags { padding-top: .75em; }
 #provider-directory .provider > .pd-facts { margin: .9em 1.25em 0; padding: .9em 0 0; border-top: 1px solid var(--pd-border); }
 #provider-directory .provider > .p-note { font-size: .9em; }
 #provider-directory .provider > .button-container { margin-top: auto; padding-top: 1em; padding-bottom: 1.25em; }   /* buttons line up along the card bottom */
@@ -112,10 +111,13 @@
 #provider-directory .pd-dots button:hover { background: #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.35); }
 #provider-directory .pd-dots button[aria-current="true"] { background: var(--pd-gold); }
 
-/* ---------- Tags and facts (tags borrow the .offer-icon accent treatment) ---------- */
-#provider-directory .pd-tags { display: flex; flex-wrap: wrap; gap: .35em; list-style: none; }
-#provider-directory .pd-tags li { margin: 0; padding: .05em .8em; border-radius: 25px; font-size: .75em; color: var(--pd-text);
-  background: rgba(var(--accent-rgb, 52, 165, 142), .15); box-shadow: inset 0 0 0 1px var(--pd-accent); }
+/* ---------- Tags and facts ---------- */
+#provider-directory .item-tags { margin: 0; padding: 1em 1.25em 0; }
+.item-tags li {
+  margin: 0; padding: .05em .8em; border-radius: 25px; font-size: .75em; color: var(--pd-text);
+  background: rgba(var(--accent-rgb, 52, 165, 142), .15); box-shadow: inset 0 0 0 1px var(--pd-accent);
+}
+
 #provider-directory .pd-facts { display: grid; grid-template-columns: max-content 1fr; gap: .2em 1em; font-size: .85em; }
 #provider-directory .pd-facts dt { margin: 0; color: var(--pd-dim); }
 #provider-directory .pd-facts dd { margin: 0; color: var(--pd-text); }

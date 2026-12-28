@@ -3,7 +3,11 @@
         <span class="offer-icon icon fa-solid fa-{{ include.icon }}" aria-hidden="true"></span>
         <div class="offer-titles">
             <h3>{{ include.title }}</h3>
-            <p class="offer-tag">{{ include.tags | join: " &bull; " }}</p>
+            <ul class="item-tags">
+                {% for t in include.tags %}
+                <li>{{ t }}</li>
+                {% endfor %}
+            </ul>
         </div>
     </div>
     <p>{{ include.description }}</p>
