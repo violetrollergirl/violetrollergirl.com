@@ -13,5 +13,6 @@ conditionally_load:
   <p>Spending quality time together one-on-one is lovely, but I'd be remiss not to introduce you to some of my stunning friends. So if you're looking for even more <em>plug and play</em> fun, I can coordinate threesomes (or moresomes) in a range of configurations with the extraordinary providers I list here. And please <a href="/contact/">let me know</a> if you'd like to see me with a provider who isn't listed. We could develop an expansion pack together&hellip;.</p>
 
   {% assign providers = site.data.providers | where_exp: "item", "item.duo_partner" %}
+  {% assign providers = providers | where_exp: "item", "item.name != site.title" %}
   {% include provider-list.html providers=providers %}
 </div>
