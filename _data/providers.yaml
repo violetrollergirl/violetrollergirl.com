@@ -592,6 +592,11 @@
     - url: https://tryst.link/escort/julietjae
       icon: rectangle-ad
       anchor_text: Tryst
+    - url: https://bsky.app/profile/julietjae888.bsky.social
+      icon: bluesky
+      classes:
+        - fa-brands
+      anchor_text: Bluesky
   home_city: New York, NY, USA
   gender: Woman
   pronouns:
@@ -752,6 +757,9 @@
   roles:
     - Dominant
   home_city: New York, NY, USA
+  gender: Woman
+  pronouns:
+    - She
   photos:
     - url: images/partner.icon.apex.jpg
       alt: Profile photo of Master Apex
