@@ -1,3 +1,3 @@
 ---
-redirect_to: /#hotel-arrangements
+redirect_to: /tours/#hotel-arrangements
 ---

@@ -1,3 +1,3 @@
 ---
-redirect_to: /#short-notice-availability
+redirect_to: /tours/#short-notice-availability
 ---

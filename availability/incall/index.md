@@ -1,3 +1,3 @@
 ---
-redirect_to: /#incall-availability
+redirect_to: /tours/#incall-availability
 ---
